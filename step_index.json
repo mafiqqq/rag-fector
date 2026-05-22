@@ -1,0 +1,4046 @@
+[
+  {
+    "id": "13044efd1e21",
+    "text": "Given I am logged into SemiPortal",
+    "metadata": {
+      "keyword": "given",
+      "step_text": "I am logged into SemiPortal",
+      "source_feature": "63.021 Assembly Workflow.feature",
+      "entities": [],
+      "module": "assembly"
+    }
+  },
+  {
+    "id": "e1d53c344705",
+    "text": "When I open menu \"Modeling | Main\"",
+    "metadata": {
+      "keyword": "when",
+      "step_text": "I open menu \"Modeling | Main\"",
+      "source_feature": "63.021 Assembly Workflow.feature",
+      "entities": [
+        "Modeling | Main"
+      ],
+      "module": "assembly"
+    }
+  },
+  {
+    "id": "346d37ca1ae1",
+    "text": "And I select \"Assembly Workflow\" in tree menu \"All Maint\"",
+    "metadata": {
+      "keyword": "and",
+      "step_text": "I select \"Assembly Workflow\" in tree menu \"All Maint\"",
+      "source_feature": "63.021 Assembly Workflow.feature",
+      "entities": [
+        "All Maint",
+        "assembly",
+        "Assembly Workflow"
+      ],
+      "module": "assembly"
+    }
+  },
+  {
+    "id": "a7a71f96f27f",
+    "text": "And I click on \"New\"",
+    "metadata": {
+      "keyword": "and",
+      "step_text": "I click on \"New\"",
+      "source_feature": "63.021 Assembly Workflow.feature",
+      "entities": [
+        "New"
+      ],
+      "module": "assembly"
+    }
+  },
+  {
+    "id": "022c7b8a98dd",
+    "text": "Then I should see page \"Assembly Workflow\" with",
+    "metadata": {
+      "keyword": "then",
+      "step_text": "I should see page \"Assembly Workflow\" with",
+      "source_feature": "63.021 Assembly Workflow.feature",
+      "entities": [
+        "assembly",
+        "Assembly Workflow"
+      ],
+      "module": "assembly"
+    }
+  },
+  {
+    "id": "9a17e3a84fdd",
+    "text": "And controls should have state",
+    "metadata": {
+      "keyword": "and",
+      "step_text": "controls should have state",
+      "source_feature": "63.021 Assembly Workflow.feature",
+      "entities": [],
+      "module": "assembly"
+    }
+  },
+  {
+    "id": "25cc5f39123e",
+    "text": "And I should see section \"General\" expanded",
+    "metadata": {
+      "keyword": "and",
+      "step_text": "I should see section \"General\" expanded",
+      "source_feature": "63.021 Assembly Workflow.feature",
+      "entities": [
+        "General"
+      ],
+      "module": "assembly"
+    }
+  },
+  {
+    "id": "135e21994bbc",
+    "text": "And I should see section \"Workflow Diagram\" expanded",
+    "metadata": {
+      "keyword": "and",
+      "step_text": "I should see section \"Workflow Diagram\" expanded",
+      "source_feature": "63.021 Assembly Workflow.feature",
+      "entities": [
+        "Workflow Diagram"
+      ],
+      "module": "assembly"
+    }
+  },
+  {
+    "id": "85bccc6236f2",
+    "text": "And I should see section \"User Fields\" collapsed",
+    "metadata": {
+      "keyword": "and",
+      "step_text": "I should see section \"User Fields\" collapsed",
+      "source_feature": "63.021 Assembly Workflow.feature",
+      "entities": [
+        "user",
+        "User Fields"
+      ],
+      "module": "assembly"
+    }
+  },
+  {
+    "id": "cadd105b2f4e",
+    "text": "And I should see section \"Last Change Information\" collapsed",
+    "metadata": {
+      "keyword": "and",
+      "step_text": "I should see section \"Last Change Information\" collapsed",
+      "source_feature": "63.021 Assembly Workflow.feature",
+      "entities": [
+        "Last Change Information"
+      ],
+      "module": "assembly"
+    }
+  },
+  {
+    "id": "785832c4aece",
+    "text": "And I click on \"Expand All\"",
+    "metadata": {
+      "keyword": "and",
+      "step_text": "I click on \"Expand All\"",
+      "source_feature": "63.021 Assembly Workflow.feature",
+      "entities": [
+        "Expand All"
+      ],
+      "module": "assembly"
+    }
+  },
+  {
+    "id": "5415846dc630",
+    "text": "And I should see section \"User Fields\" expanded",
+    "metadata": {
+      "keyword": "and",
+      "step_text": "I should see section \"User Fields\" expanded",
+      "source_feature": "63.021 Assembly Workflow.feature",
+      "entities": [
+        "user",
+        "User Fields"
+      ],
+      "module": "assembly"
+    }
+  },
+  {
+    "id": "6bd3c877afcc",
+    "text": "And I should see section \"Last Change Information\" expanded",
+    "metadata": {
+      "keyword": "and",
+      "step_text": "I should see section \"Last Change Information\" expanded",
+      "source_feature": "63.021 Assembly Workflow.feature",
+      "entities": [
+        "Last Change Information"
+      ],
+      "module": "assembly"
+    }
+  },
+  {
+    "id": "f423e87d09bb",
+    "text": "And I should see section \"General\" with",
+    "metadata": {
+      "keyword": "and",
+      "step_text": "I should see section \"General\" with",
+      "source_feature": "63.021 Assembly Workflow.feature",
+      "entities": [
+        "General"
+      ],
+      "module": "assembly"
+    }
+  },
+  {
+    "id": "69037895da1f",
+    "text": "And I should see section \"Details\" with",
+    "metadata": {
+      "keyword": "and",
+      "step_text": "I should see section \"Details\" with",
+      "source_feature": "63.021 Assembly Workflow.feature",
+      "entities": [
+        "Details"
+      ],
+      "module": "assembly"
+    }
+  },
+  {
+    "id": "14dce9fbe308",
+    "text": "And I click on \"Collapse All\"",
+    "metadata": {
+      "keyword": "and",
+      "step_text": "I click on \"Collapse All\"",
+      "source_feature": "63.021 Assembly Workflow.feature",
+      "entities": [
+        "Collapse All"
+      ],
+      "module": "assembly"
+    }
+  },
+  {
+    "id": "396fb4e65acd",
+    "text": "And I should see section \"General\" collapsed",
+    "metadata": {
+      "keyword": "and",
+      "step_text": "I should see section \"General\" collapsed",
+      "source_feature": "63.021 Assembly Workflow.feature",
+      "entities": [
+        "General"
+      ],
+      "module": "assembly"
+    }
+  },
+  {
+    "id": "15b30a5c9b0e",
+    "text": "And I should see section \"Workflow Diagram\" collapsed",
+    "metadata": {
+      "keyword": "and",
+      "step_text": "I should see section \"Workflow Diagram\" collapsed",
+      "source_feature": "63.021 Assembly Workflow.feature",
+      "entities": [
+        "Workflow Diagram"
+      ],
+      "module": "assembly"
+    }
+  },
+  {
+    "id": "3d876c6b7f7e",
+    "text": "And I close modeling page \"Assembly Workflow\"",
+    "metadata": {
+      "keyword": "and",
+      "step_text": "I close modeling page \"Assembly Workflow\"",
+      "source_feature": "63.021 Assembly Workflow.feature",
+      "entities": [
+        "assembly",
+        "Assembly Workflow"
+      ],
+      "module": "assembly"
+    }
+  },
+  {
+    "id": "f18c65bb6717",
+    "text": "Then I should see page \"Main\"",
+    "metadata": {
+      "keyword": "then",
+      "step_text": "I should see page \"Main\"",
+      "source_feature": "63.021 Assembly Workflow.feature",
+      "entities": [
+        "Main"
+      ],
+      "module": "assembly"
+    }
+  },
+  {
+    "id": "d7452049de28",
+    "text": "And I populate form with",
+    "metadata": {
+      "keyword": "and",
+      "step_text": "I populate form with",
+      "source_feature": "63.021 Assembly Workflow.feature",
+      "entities": [],
+      "module": "assembly"
+    }
+  },
+  {
+    "id": "ef1d1846893a",
+    "text": "And I drag instance \"ASY_S01:1\" from Specs on diagram \"Workflow Diagram\"",
+    "metadata": {
+      "keyword": "and",
+      "step_text": "I drag instance \"ASY_S01:1\" from Specs on diagram \"Workflow Diagram\"",
+      "source_feature": "63.021 Assembly Workflow.feature",
+      "entities": [
+        "ASY_S01:1",
+        "Workflow Diagram"
+      ],
+      "module": "assembly"
+    }
+  },
+  {
+    "id": "c3fa08586084",
+    "text": "And I click on \"Save\"",
+    "metadata": {
+      "keyword": "and",
+      "step_text": "I click on \"Save\"",
+      "source_feature": "63.021 Assembly Workflow.feature",
+      "entities": [
+        "Save"
+      ],
+      "module": "assembly"
+    }
+  },
+  {
+    "id": "eb8dca335f0a",
+    "text": "Then I should see \"error\" message containing \"The input data length for the field Description exceeds its field length\"",
+    "metadata": {
+      "keyword": "then",
+      "step_text": "I should see \"error\" message containing \"The input data length for the field Description exceeds its field length\"",
+      "source_feature": "63.021 Assembly Workflow.feature",
+      "entities": [
+        "error",
+        "The input data length for the field Description exceeds its field length"
+      ],
+      "module": "assembly"
+    }
+  },
+  {
+    "id": "3748226f8d33",
+    "text": "Then I should see \"success\" message containing \"Assembly Workflow '{Prefix}DescCharLim{Suffix} (1)*' added on...\"",
+    "metadata": {
+      "keyword": "then",
+      "step_text": "I should see \"success\" message containing \"Assembly Workflow '{Prefix}DescCharLim{Suffix} (1)*' added on...\"",
+      "source_feature": "63.021 Assembly Workflow.feature",
+      "entities": [
+        "Assembly Workflow '{Prefix}DescCharLim{Suffix} (1)*' added on...",
+        "success",
+        "assembly"
+      ],
+      "module": "assembly"
+    }
+  },
+  {
+    "id": "f8e7fafbff60",
+    "text": "Then I should see \"error\" message containing \"The input data length for the field Notes exceeds its field length\"",
+    "metadata": {
+      "keyword": "then",
+      "step_text": "I should see \"error\" message containing \"The input data length for the field Notes exceeds its field length\"",
+      "source_feature": "63.021 Assembly Workflow.feature",
+      "entities": [
+        "error",
+        "The input data length for the field Notes exceeds its field length"
+      ],
+      "module": "assembly"
+    }
+  },
+  {
+    "id": "141cacbc5d6f",
+    "text": "Then I should see \"success\" message containing \"Assembly Workflow '{Prefix}NotesCharLim{Suffix} (1)*' added on...\"",
+    "metadata": {
+      "keyword": "then",
+      "step_text": "I should see \"success\" message containing \"Assembly Workflow '{Prefix}NotesCharLim{Suffix} (1)*' added on...\"",
+      "source_feature": "63.021 Assembly Workflow.feature",
+      "entities": [
+        "Assembly Workflow '{Prefix}NotesCharLim{Suffix} (1)*' added on...",
+        "success",
+        "assembly"
+      ],
+      "module": "assembly"
+    }
+  },
+  {
+    "id": "c9b7ecfbb392",
+    "text": "And I drag instance \"APK:1\" from Specs on diagram \"Workflow Diagram\"",
+    "metadata": {
+      "keyword": "and",
+      "step_text": "I drag instance \"APK:1\" from Specs on diagram \"Workflow Diagram\"",
+      "source_feature": "63.021 Assembly Workflow.feature",
+      "entities": [
+        "Workflow Diagram",
+        "APK:1"
+      ],
+      "module": "assembly"
+    }
+  },
+  {
+    "id": "7f387b1810bb",
+    "text": "Then I should see \"success\" message containing \"Assembly Workflow '{Prefix}AWF01{Suffix} (1)*' added on...\"",
+    "metadata": {
+      "keyword": "then",
+      "step_text": "I should see \"success\" message containing \"Assembly Workflow '{Prefix}AWF01{Suffix} (1)*' added on...\"",
+      "source_feature": "63.021 Assembly Workflow.feature",
+      "entities": [
+        "success",
+        "assembly",
+        "Assembly Workflow '{Prefix}AWF01{Suffix} (1)*' added on..."
+      ],
+      "module": "assembly"
+    }
+  },
+  {
+    "id": "8905412b541d",
+    "text": "And I select in list \"Instances\" with",
+    "metadata": {
+      "keyword": "and",
+      "step_text": "I select in list \"Instances\" with",
+      "source_feature": "63.021 Assembly Workflow.feature",
+      "entities": [
+        "Instances"
+      ],
+      "module": "assembly"
+    }
+  },
+  {
+    "id": "027af6036e55",
+    "text": "Then controls should have state",
+    "metadata": {
+      "keyword": "then",
+      "step_text": "controls should have state",
+      "source_feature": "63.021 Assembly Workflow.feature",
+      "entities": [],
+      "module": "assembly"
+    }
+  },
+  {
+    "id": "20a0042c1d83",
+    "text": "Then I should see \"warning\" message containing \"- Required field Assembly Workflow is not entered\"",
+    "metadata": {
+      "keyword": "then",
+      "step_text": "I should see \"warning\" message containing \"- Required field Assembly Workflow is not entered\"",
+      "source_feature": "63.021 Assembly Workflow.feature",
+      "entities": [
+        "- Required field Assembly Workflow is not entered",
+        "warning",
+        "assembly"
+      ],
+      "module": "assembly"
+    }
+  },
+  {
+    "id": "0914f9710c1e",
+    "text": "Then I should see \"error\" message containing \"Evaluation error: field 'StepType' cannot be accessed through null object reference at CDO 'AssemblyWorkflowMaint' in expression '(ObjectToChange.FirstStep.StepType = 1) AND (ObjectToChange.FirstStep.Spec.ObjectCategory <> 'SCHEDULED') AND (ObjectToChange.FirstStep.Spec.ObjectCategory <> 'WIP')'\"",
+    "metadata": {
+      "keyword": "then",
+      "step_text": "I should see \"error\" message containing \"Evaluation error: field 'StepType' cannot be accessed through null object reference at CDO 'AssemblyWorkflowMaint' in expression '(ObjectToChange.FirstStep.StepType = 1) AND (ObjectToChange.FirstStep.Spec.ObjectCategory <> 'SCHEDULED') AND (ObjectToChange.FirstStep.Spec.ObjectCategory <> 'WIP')'\"",
+      "source_feature": "63.021 Assembly Workflow.feature",
+      "entities": [
+        "error",
+        "assembly",
+        "Evaluation error: field 'StepType' cannot be accessed through null object reference at CDO 'AssemblyWorkflowMaint' in expression '(ObjectToChange.FirstStep.StepType = 1) AND (ObjectToChange.FirstStep.Spec.ObjectCategory <> 'SCHEDULED') AND (ObjectToChange.FirstStep.Spec.ObjectCategory <> 'WIP')'"
+      ],
+      "module": "assembly"
+    }
+  },
+  {
+    "id": "00db05e8c245",
+    "text": "Then I should see \"error\" message containing \"Field 'Revision' requires input\"",
+    "metadata": {
+      "keyword": "then",
+      "step_text": "I should see \"error\" message containing \"Field 'Revision' requires input\"",
+      "source_feature": "63.021 Assembly Workflow.feature",
+      "entities": [
+        "error",
+        "revision",
+        "Field 'Revision' requires input"
+      ],
+      "module": "assembly"
+    }
+  },
+  {
+    "id": "05366ed47aa8",
+    "text": "And I lock \"Assembly Workflow\" \"{Prefix}DescCharLim{Suffix}:1\"",
+    "metadata": {
+      "keyword": "and",
+      "step_text": "I lock \"Assembly Workflow\" \"{Prefix}DescCharLim{Suffix}:1\"",
+      "source_feature": "63.021 Assembly Workflow.feature",
+      "entities": [
+        "{Prefix}DescCharLim{Suffix}:1",
+        "assembly",
+        "Assembly Workflow"
+      ],
+      "module": "assembly"
+    }
+  },
+  {
+    "id": "8ebb42cf8886",
+    "text": "Then I should see \"success\" message containing \"Assembly Workflow '{Prefix}DescCharLim{Suffix} (1)*' updated on...\"",
+    "metadata": {
+      "keyword": "then",
+      "step_text": "I should see \"success\" message containing \"Assembly Workflow '{Prefix}DescCharLim{Suffix} (1)*' updated on...\"",
+      "source_feature": "63.021 Assembly Workflow.feature",
+      "entities": [
+        "success",
+        "assembly",
+        "Assembly Workflow '{Prefix}DescCharLim{Suffix} (1)*' updated on..."
+      ],
+      "module": "assembly"
+    }
+  },
+  {
+    "id": "546ac71f7e93",
+    "text": "And I should see \"{Prefix}DescCharLim{Suffix}:1\" locked",
+    "metadata": {
+      "keyword": "and",
+      "step_text": "I should see \"{Prefix}DescCharLim{Suffix}:1\" locked",
+      "source_feature": "63.021 Assembly Workflow.feature",
+      "entities": [
+        "{Prefix}DescCharLim{Suffix}:1"
+      ],
+      "module": "assembly"
+    }
+  },
+  {
+    "id": "6dc96243c17a",
+    "text": "Then I should see \"error\" message containing \"The object is locked. Changes cannot be made until the object is unlocked.\"",
+    "metadata": {
+      "keyword": "then",
+      "step_text": "I should see \"error\" message containing \"The object is locked. Changes cannot be made until the object is unlocked.\"",
+      "source_feature": "63.021 Assembly Workflow.feature",
+      "entities": [
+        "error",
+        "The object is locked. Changes cannot be made until the object is unlocked."
+      ],
+      "module": "assembly"
+    }
+  },
+  {
+    "id": "08126eb4d7d7",
+    "text": "And I unlock \"Assembly Workflow\" \"{Prefix}DescCharLim{Suffix}:1\"",
+    "metadata": {
+      "keyword": "and",
+      "step_text": "I unlock \"Assembly Workflow\" \"{Prefix}DescCharLim{Suffix}:1\"",
+      "source_feature": "63.021 Assembly Workflow.feature",
+      "entities": [
+        "{Prefix}DescCharLim{Suffix}:1",
+        "assembly",
+        "Assembly Workflow"
+      ],
+      "module": "assembly"
+    }
+  },
+  {
+    "id": "8a89c493fb47",
+    "text": "And I should see \"{Prefix}DescCharLim{Suffix}:1\" unlocked",
+    "metadata": {
+      "keyword": "and",
+      "step_text": "I should see \"{Prefix}DescCharLim{Suffix}:1\" unlocked",
+      "source_feature": "63.021 Assembly Workflow.feature",
+      "entities": [
+        "{Prefix}DescCharLim{Suffix}:1"
+      ],
+      "module": "assembly"
+    }
+  },
+  {
+    "id": "8eb1e2e28bb8",
+    "text": "Then I should see \"success\" message containing \"Assembly Workflow '{Prefix}DescCharLimA{Suffix} (1A)*' updated on...\"",
+    "metadata": {
+      "keyword": "then",
+      "step_text": "I should see \"success\" message containing \"Assembly Workflow '{Prefix}DescCharLimA{Suffix} (1A)*' updated on...\"",
+      "source_feature": "63.021 Assembly Workflow.feature",
+      "entities": [
+        "Assembly Workflow '{Prefix}DescCharLimA{Suffix} (1A)*' updated on...",
+        "success",
+        "assembly"
+      ],
+      "module": "assembly"
+    }
+  },
+  {
+    "id": "a700044372a1",
+    "text": "And I drag instance \"BGD:1\" from Specs on diagram \"Workflow Diagram\"",
+    "metadata": {
+      "keyword": "and",
+      "step_text": "I drag instance \"BGD:1\" from Specs on diagram \"Workflow Diagram\"",
+      "source_feature": "63.021 Assembly Workflow.feature",
+      "entities": [
+        "BGD:1",
+        "Workflow Diagram"
+      ],
+      "module": "assembly"
+    }
+  },
+  {
+    "id": "d657b26870ea",
+    "text": "Then I should see \"success\" message containing \"Assembly Workflow '{Prefix}$$$$$$$$$$${Suffix} ($$$$$)*' added on...\"",
+    "metadata": {
+      "keyword": "then",
+      "step_text": "I should see \"success\" message containing \"Assembly Workflow '{Prefix}$$$$$$$$$$${Suffix} ($$$$$)*' added on...\"",
+      "source_feature": "63.021 Assembly Workflow.feature",
+      "entities": [
+        "success",
+        "Assembly Workflow '{Prefix}$$$$$$$$$$${Suffix} ($$$$$)*' added on...",
+        "assembly"
+      ],
+      "module": "assembly"
+    }
+  },
+  {
+    "id": "6b67df45fe17",
+    "text": "And I click on \"Reset\"",
+    "metadata": {
+      "keyword": "and",
+      "step_text": "I click on \"Reset\"",
+      "source_feature": "63.021 Assembly Workflow.feature",
+      "entities": [
+        "Reset"
+      ],
+      "module": "assembly"
+    }
+  },
+  {
+    "id": "4d72ea173f3c",
+    "text": "And I click on \"No\" on dialog",
+    "metadata": {
+      "keyword": "and",
+      "step_text": "I click on \"No\" on dialog",
+      "source_feature": "63.021 Assembly Workflow.feature",
+      "entities": [
+        "No"
+      ],
+      "module": "assembly"
+    }
+  },
+  {
+    "id": "5a47bc475fe9",
+    "text": "And I click on \"New Rev\"",
+    "metadata": {
+      "keyword": "and",
+      "step_text": "I click on \"New Rev\"",
+      "source_feature": "63.021 Assembly Workflow.feature",
+      "entities": [
+        "New Rev"
+      ],
+      "module": "assembly"
+    }
+  },
+  {
+    "id": "06f44758ebf0",
+    "text": "And I click on \"Yes\" on dialog",
+    "metadata": {
+      "keyword": "and",
+      "step_text": "I click on \"Yes\" on dialog",
+      "source_feature": "63.021 Assembly Workflow.feature",
+      "entities": [
+        "Yes"
+      ],
+      "module": "assembly"
+    }
+  },
+  {
+    "id": "4f87c730f56f",
+    "text": "And I drag instance \"BGD_S01:1\" from Specs on diagram \"Workflow Diagram\"",
+    "metadata": {
+      "keyword": "and",
+      "step_text": "I drag instance \"BGD_S01:1\" from Specs on diagram \"Workflow Diagram\"",
+      "source_feature": "63.021 Assembly Workflow.feature",
+      "entities": [
+        "BGD_S01:1",
+        "Workflow Diagram"
+      ],
+      "module": "assembly"
+    }
+  },
+  {
+    "id": "6e012d2ec8d3",
+    "text": "Then I should see \"success\" message containing \"New Assembly Workflow revision '{Prefix}AWF01{Suffix} (2)' added on...\"",
+    "metadata": {
+      "keyword": "then",
+      "step_text": "I should see \"success\" message containing \"New Assembly Workflow revision '{Prefix}AWF01{Suffix} (2)' added on...\"",
+      "source_feature": "63.021 Assembly Workflow.feature",
+      "entities": [
+        "revision",
+        "success",
+        "assembly",
+        "New Assembly Workflow revision '{Prefix}AWF01{Suffix} (2)' added on..."
+      ],
+      "module": "assembly"
+    }
+  },
+  {
+    "id": "aa55bb49bd85",
+    "text": "And I drag instance \"Die Attach:1\" from Specs on diagram \"Workflow Diagram\"",
+    "metadata": {
+      "keyword": "and",
+      "step_text": "I drag instance \"Die Attach:1\" from Specs on diagram \"Workflow Diagram\"",
+      "source_feature": "63.021 Assembly Workflow.feature",
+      "entities": [
+        "Workflow Diagram",
+        "Die Attach:1"
+      ],
+      "module": "assembly"
+    }
+  },
+  {
+    "id": "9f70cd506ee6",
+    "text": "And I drag instance \"Die Attach\" \"1\" inches right on \"Workflow Diagram\"",
+    "metadata": {
+      "keyword": "and",
+      "step_text": "I drag instance \"Die Attach\" \"1\" inches right on \"Workflow Diagram\"",
+      "source_feature": "63.021 Assembly Workflow.feature",
+      "entities": [
+        "Workflow Diagram",
+        "1",
+        "Die Attach"
+      ],
+      "module": "assembly"
+    }
+  },
+  {
+    "id": "e91fce80689d",
+    "text": "And I drag instance \"DEPOSITION:1\" from Specs on diagram \"Workflow Diagram\"",
+    "metadata": {
+      "keyword": "and",
+      "step_text": "I drag instance \"DEPOSITION:1\" from Specs on diagram \"Workflow Diagram\"",
+      "source_feature": "63.021 Assembly Workflow.feature",
+      "entities": [
+        "DEPOSITION:1",
+        "Workflow Diagram"
+      ],
+      "module": "assembly"
+    }
+  },
+  {
+    "id": "26a0534962c1",
+    "text": "And I drag instance \"DEPOSITION\" \"2\" inches right on \"Workflow Diagram\"",
+    "metadata": {
+      "keyword": "and",
+      "step_text": "I drag instance \"DEPOSITION\" \"2\" inches right on \"Workflow Diagram\"",
+      "source_feature": "63.021 Assembly Workflow.feature",
+      "entities": [
+        "Workflow Diagram",
+        "2",
+        "DEPOSITION"
+      ],
+      "module": "assembly"
+    }
+  },
+  {
+    "id": "86c54cc7b965",
+    "text": "And I drag instance \"INSPECT:1\" from Specs on diagram \"Workflow Diagram\"",
+    "metadata": {
+      "keyword": "and",
+      "step_text": "I drag instance \"INSPECT:1\" from Specs on diagram \"Workflow Diagram\"",
+      "source_feature": "63.021 Assembly Workflow.feature",
+      "entities": [
+        "INSPECT:1",
+        "Workflow Diagram"
+      ],
+      "module": "assembly"
+    }
+  },
+  {
+    "id": "972885a325b3",
+    "text": "And I drag instance \"INSPECT\" \"3\" inches right on \"Workflow Diagram\"",
+    "metadata": {
+      "keyword": "and",
+      "step_text": "I drag instance \"INSPECT\" \"3\" inches right on \"Workflow Diagram\"",
+      "source_feature": "63.021 Assembly Workflow.feature",
+      "entities": [
+        "Workflow Diagram",
+        "INSPECT",
+        "3"
+      ],
+      "module": "assembly"
+    }
+  },
+  {
+    "id": "93eb805e7820",
+    "text": "And I drag path from instance \"Die Attach\" to instance \"DEPOSITION\" on diagram \"Workflow Diagram\"",
+    "metadata": {
+      "keyword": "and",
+      "step_text": "I drag path from instance \"Die Attach\" to instance \"DEPOSITION\" on diagram \"Workflow Diagram\"",
+      "source_feature": "63.021 Assembly Workflow.feature",
+      "entities": [
+        "Workflow Diagram",
+        "Die Attach",
+        "DEPOSITION"
+      ],
+      "module": "assembly"
+    }
+  },
+  {
+    "id": "077f72d9335d",
+    "text": "And I drag path from instance \"DEPOSITION\" to instance \"INSPECT\" on diagram \"Workflow Diagram\"",
+    "metadata": {
+      "keyword": "and",
+      "step_text": "I drag path from instance \"DEPOSITION\" to instance \"INSPECT\" on diagram \"Workflow Diagram\"",
+      "source_feature": "63.021 Assembly Workflow.feature",
+      "entities": [
+        "Workflow Diagram",
+        "INSPECT",
+        "DEPOSITION"
+      ],
+      "module": "assembly"
+    }
+  },
+  {
+    "id": "23a1676191f4",
+    "text": "And I drag rework path from instance \"INSPECT\" to instance \"Die Attach\" on diagram \"Workflow Diagram\"",
+    "metadata": {
+      "keyword": "and",
+      "step_text": "I drag rework path from instance \"INSPECT\" to instance \"Die Attach\" on diagram \"Workflow Diagram\"",
+      "source_feature": "63.021 Assembly Workflow.feature",
+      "entities": [
+        "Workflow Diagram",
+        "Die Attach",
+        "INSPECT"
+      ],
+      "module": "assembly"
+    }
+  },
+  {
+    "id": "96fc66a1060a",
+    "text": "And I drag instance \"{Prefix}AWF01{Suffix}:1\" from Workflows on diagram \"Workflow Diagram\"",
+    "metadata": {
+      "keyword": "and",
+      "step_text": "I drag instance \"{Prefix}AWF01{Suffix}:1\" from Workflows on diagram \"Workflow Diagram\"",
+      "source_feature": "63.021 Assembly Workflow.feature",
+      "entities": [
+        "Workflow Diagram",
+        "{Prefix}AWF01{Suffix}:1"
+      ],
+      "module": "assembly"
+    }
+  },
+  {
+    "id": "dee4da47fbfb",
+    "text": "And I drag path from instance \"INSPECT\" to instance \"{Prefix}AWF01{Suffix}\" on diagram \"Workflow Diagram\"",
+    "metadata": {
+      "keyword": "and",
+      "step_text": "I drag path from instance \"INSPECT\" to instance \"{Prefix}AWF01{Suffix}\" on diagram \"Workflow Diagram\"",
+      "source_feature": "63.021 Assembly Workflow.feature",
+      "entities": [
+        "Workflow Diagram",
+        "INSPECT",
+        "{Prefix}AWF01{Suffix}"
+      ],
+      "module": "assembly"
+    }
+  },
+  {
+    "id": "189a982c0927",
+    "text": "Then I should see \"success\" message containing \"New Assembly Workflow revision '{Prefix}AWF01{Suffix} (3)' added on...\"",
+    "metadata": {
+      "keyword": "then",
+      "step_text": "I should see \"success\" message containing \"New Assembly Workflow revision '{Prefix}AWF01{Suffix} (3)' added on...\"",
+      "source_feature": "63.021 Assembly Workflow.feature",
+      "entities": [
+        "New Assembly Workflow revision '{Prefix}AWF01{Suffix} (3)' added on...",
+        "revision",
+        "success",
+        "assembly"
+      ],
+      "module": "assembly"
+    }
+  },
+  {
+    "id": "2d5c25dc9719",
+    "text": "And I drag instance \"DIFFUSION:1\" from Specs on diagram \"Workflow Diagram\"",
+    "metadata": {
+      "keyword": "and",
+      "step_text": "I drag instance \"DIFFUSION:1\" from Specs on diagram \"Workflow Diagram\"",
+      "source_feature": "63.021 Assembly Workflow.feature",
+      "entities": [
+        "Workflow Diagram",
+        "DIFFUSION:1"
+      ],
+      "module": "assembly"
+    }
+  },
+  {
+    "id": "896f4060baef",
+    "text": "And I drag instance \"DIFFUSION\" \"4\" inches right on \"Workflow Diagram\"",
+    "metadata": {
+      "keyword": "and",
+      "step_text": "I drag instance \"DIFFUSION\" \"4\" inches right on \"Workflow Diagram\"",
+      "source_feature": "63.021 Assembly Workflow.feature",
+      "entities": [
+        "4",
+        "Workflow Diagram",
+        "DIFFUSION"
+      ],
+      "module": "assembly"
+    }
+  },
+  {
+    "id": "7306b8ffa5ec",
+    "text": "And I drag alternate path from instance \"Die Attach\" to instance \"DIFFUSION\" on diagram \"Workflow Diagram\"",
+    "metadata": {
+      "keyword": "and",
+      "step_text": "I drag alternate path from instance \"Die Attach\" to instance \"DIFFUSION\" on diagram \"Workflow Diagram\"",
+      "source_feature": "63.021 Assembly Workflow.feature",
+      "entities": [
+        "Workflow Diagram",
+        "Die Attach",
+        "DIFFUSION"
+      ],
+      "module": "assembly"
+    }
+  },
+  {
+    "id": "b47dacc622ce",
+    "text": "And I delete path from instance \"INSPECT\" to instance \"{Prefix}AWF01{Suffix}\" on diagram \"Workflow Diagram\"",
+    "metadata": {
+      "keyword": "and",
+      "step_text": "I delete path from instance \"INSPECT\" to instance \"{Prefix}AWF01{Suffix}\" on diagram \"Workflow Diagram\"",
+      "source_feature": "63.021 Assembly Workflow.feature",
+      "entities": [
+        "Workflow Diagram",
+        "INSPECT",
+        "{Prefix}AWF01{Suffix}"
+      ],
+      "module": "assembly"
+    }
+  },
+  {
+    "id": "ad7cce8f39c1",
+    "text": "And I drag alternate path from instance \"INSPECT\" to instance \"DEPOSITION\" on diagram \"Workflow Diagram\"",
+    "metadata": {
+      "keyword": "and",
+      "step_text": "I drag alternate path from instance \"INSPECT\" to instance \"DEPOSITION\" on diagram \"Workflow Diagram\"",
+      "source_feature": "63.021 Assembly Workflow.feature",
+      "entities": [
+        "Workflow Diagram",
+        "INSPECT",
+        "DEPOSITION"
+      ],
+      "module": "assembly"
+    }
+  },
+  {
+    "id": "3b421edc9bbd",
+    "text": "And I drag rework path from instance \"DEPOSITION\" to instance \"Die Attach\" on diagram \"Workflow Diagram\"",
+    "metadata": {
+      "keyword": "and",
+      "step_text": "I drag rework path from instance \"DEPOSITION\" to instance \"Die Attach\" on diagram \"Workflow Diagram\"",
+      "source_feature": "63.021 Assembly Workflow.feature",
+      "entities": [
+        "Workflow Diagram",
+        "Die Attach",
+        "DEPOSITION"
+      ],
+      "module": "assembly"
+    }
+  },
+  {
+    "id": "96030832616c",
+    "text": "Then I should see \"success\" message containing \"Assembly Workflow '{Prefix}AWF01{Suffix} (3)' updated on...\"",
+    "metadata": {
+      "keyword": "then",
+      "step_text": "I should see \"success\" message containing \"Assembly Workflow '{Prefix}AWF01{Suffix} (3)' updated on...\"",
+      "source_feature": "63.021 Assembly Workflow.feature",
+      "entities": [
+        "Assembly Workflow '{Prefix}AWF01{Suffix} (3)' updated on...",
+        "success",
+        "assembly"
+      ],
+      "module": "assembly"
+    }
+  },
+  {
+    "id": "679187b0a66f",
+    "text": "And I modify alternate path from instance \"Die Attach\" to instance \"DIFFUSION\" on diagram \"Workflow Diagram\"",
+    "metadata": {
+      "keyword": "and",
+      "step_text": "I modify alternate path from instance \"Die Attach\" to instance \"DIFFUSION\" on diagram \"Workflow Diagram\"",
+      "source_feature": "63.021 Assembly Workflow.feature",
+      "entities": [
+        "Workflow Diagram",
+        "Die Attach",
+        "DIFFUSION"
+      ],
+      "module": "assembly"
+    }
+  },
+  {
+    "id": "a9f1a6309dca",
+    "text": "And I populate popup \"Path Details\" with",
+    "metadata": {
+      "keyword": "and",
+      "step_text": "I populate popup \"Path Details\" with",
+      "source_feature": "63.021 Assembly Workflow.feature",
+      "entities": [
+        "Path Details"
+      ],
+      "module": "assembly"
+    }
+  },
+  {
+    "id": "f30d9093975c",
+    "text": "And I click on \"OK\" on popup \"Path Details\"",
+    "metadata": {
+      "keyword": "and",
+      "step_text": "I click on \"OK\" on popup \"Path Details\"",
+      "source_feature": "63.021 Assembly Workflow.feature",
+      "entities": [
+        "OK",
+        "Path Details"
+      ],
+      "module": "assembly"
+    }
+  },
+  {
+    "id": "719f89efbdcb",
+    "text": "And I modify path from instance \"INSPECT\" to instance \"{Prefix}AWF01{Suffix}\" on diagram \"Workflow Diagram\"",
+    "metadata": {
+      "keyword": "and",
+      "step_text": "I modify path from instance \"INSPECT\" to instance \"{Prefix}AWF01{Suffix}\" on diagram \"Workflow Diagram\"",
+      "source_feature": "63.021 Assembly Workflow.feature",
+      "entities": [
+        "Workflow Diagram",
+        "INSPECT",
+        "{Prefix}AWF01{Suffix}"
+      ],
+      "module": "assembly"
+    }
+  },
+  {
+    "id": "5dd5a7be8801",
+    "text": "And I modify rework path from instance \"INSPECT\" to instance \"Die Attach\" on diagram \"Workflow Diagram\"",
+    "metadata": {
+      "keyword": "and",
+      "step_text": "I modify rework path from instance \"INSPECT\" to instance \"Die Attach\" on diagram \"Workflow Diagram\"",
+      "source_feature": "63.021 Assembly Workflow.feature",
+      "entities": [
+        "Workflow Diagram",
+        "Die Attach",
+        "INSPECT"
+      ],
+      "module": "assembly"
+    }
+  },
+  {
+    "id": "01ab28b573aa",
+    "text": "And I populate popup \"Rework Path Details\" with",
+    "metadata": {
+      "keyword": "and",
+      "step_text": "I populate popup \"Rework Path Details\" with",
+      "source_feature": "63.021 Assembly Workflow.feature",
+      "entities": [
+        "Rework Path Details"
+      ],
+      "module": "assembly"
+    }
+  },
+  {
+    "id": "77165efb83c1",
+    "text": "And I click on \"Close\" on popup \"Rework Path Details\"",
+    "metadata": {
+      "keyword": "and",
+      "step_text": "I click on \"Close\" on popup \"Rework Path Details\"",
+      "source_feature": "63.021 Assembly Workflow.feature",
+      "entities": [
+        "Rework Path Details",
+        "Close"
+      ],
+      "module": "assembly"
+    }
+  },
+  {
+    "id": "e63df3386d6e",
+    "text": "Then I should see popup \"Rework Path Details\" with",
+    "metadata": {
+      "keyword": "then",
+      "step_text": "I should see popup \"Rework Path Details\" with",
+      "source_feature": "63.021 Assembly Workflow.feature",
+      "entities": [
+        "Rework Path Details"
+      ],
+      "module": "assembly"
+    }
+  },
+  {
+    "id": "6f45fc9cd23c",
+    "text": "And I click on \"OK\" on popup \"Rework Path Details\"",
+    "metadata": {
+      "keyword": "and",
+      "step_text": "I click on \"OK\" on popup \"Rework Path Details\"",
+      "source_feature": "63.021 Assembly Workflow.feature",
+      "entities": [
+        "OK",
+        "Rework Path Details"
+      ],
+      "module": "assembly"
+    }
+  },
+  {
+    "id": "51ca88245861",
+    "text": "And I modify instance \"DEPOSITION\" on diagram \"Workflow Diagram\"",
+    "metadata": {
+      "keyword": "and",
+      "step_text": "I modify instance \"DEPOSITION\" on diagram \"Workflow Diagram\"",
+      "source_feature": "63.021 Assembly Workflow.feature",
+      "entities": [
+        "Workflow Diagram",
+        "DEPOSITION"
+      ],
+      "module": "assembly"
+    }
+  },
+  {
+    "id": "e7291e166026",
+    "text": "And I populate popup \"Step Details\" with",
+    "metadata": {
+      "keyword": "and",
+      "step_text": "I populate popup \"Step Details\" with",
+      "source_feature": "63.021 Assembly Workflow.feature",
+      "entities": [
+        "Step Details"
+      ],
+      "module": "assembly"
+    }
+  },
+  {
+    "id": "d1b1f3c6fb7f",
+    "text": "And I add rows in grid \"Path Selectors\" on popup \"Step Details\" with",
+    "metadata": {
+      "keyword": "and",
+      "step_text": "I add rows in grid \"Path Selectors\" on popup \"Step Details\" with",
+      "source_feature": "63.021 Assembly Workflow.feature",
+      "entities": [
+        "Path Selectors",
+        "Step Details"
+      ],
+      "module": "assembly"
+    }
+  },
+  {
+    "id": "fb6378a93a4b",
+    "text": "And I add rows in grid \"Rework Path Selectors\" on popup \"Step Details\" with",
+    "metadata": {
+      "keyword": "and",
+      "step_text": "I add rows in grid \"Rework Path Selectors\" on popup \"Step Details\" with",
+      "source_feature": "63.021 Assembly Workflow.feature",
+      "entities": [
+        "Step Details",
+        "Rework Path Selectors"
+      ],
+      "module": "assembly"
+    }
+  },
+  {
+    "id": "cce8a8fb0e16",
+    "text": "And I click on \"OK\" on popup \"Step Details\"",
+    "metadata": {
+      "keyword": "and",
+      "step_text": "I click on \"OK\" on popup \"Step Details\"",
+      "source_feature": "63.021 Assembly Workflow.feature",
+      "entities": [
+        "OK",
+        "Step Details"
+      ],
+      "module": "assembly"
+    }
+  },
+  {
+    "id": "8955d52f1529",
+    "text": "And I update row \"1\" in grid \"Path Selectors\" on popup \"Step Details\" with",
+    "metadata": {
+      "keyword": "and",
+      "step_text": "I update row \"1\" in grid \"Path Selectors\" on popup \"Step Details\" with",
+      "source_feature": "63.021 Assembly Workflow.feature",
+      "entities": [
+        "Path Selectors",
+        "1",
+        "Step Details"
+      ],
+      "module": "assembly"
+    }
+  },
+  {
+    "id": "16479cb5da33",
+    "text": "And I update row \"1\" in grid \"Rework Path Selectors\" on popup \"Step Details\" with",
+    "metadata": {
+      "keyword": "and",
+      "step_text": "I update row \"1\" in grid \"Rework Path Selectors\" on popup \"Step Details\" with",
+      "source_feature": "63.021 Assembly Workflow.feature",
+      "entities": [
+        "1",
+        "Step Details",
+        "Rework Path Selectors"
+      ],
+      "module": "assembly"
+    }
+  },
+  {
+    "id": "5765befcde06",
+    "text": "And I modify instance \"DIFFUSION\" on diagram \"Workflow Diagram\"",
+    "metadata": {
+      "keyword": "and",
+      "step_text": "I modify instance \"DIFFUSION\" on diagram \"Workflow Diagram\"",
+      "source_feature": "63.021 Assembly Workflow.feature",
+      "entities": [
+        "Workflow Diagram",
+        "DIFFUSION"
+      ],
+      "module": "assembly"
+    }
+  },
+  {
+    "id": "d7d4cee83537",
+    "text": "Then I should see popup \"Step Details\" with",
+    "metadata": {
+      "keyword": "then",
+      "step_text": "I should see popup \"Step Details\" with",
+      "source_feature": "63.021 Assembly Workflow.feature",
+      "entities": [
+        "Step Details"
+      ],
+      "module": "assembly"
+    }
+  },
+  {
+    "id": "5cde943c2174",
+    "text": "And I modify instance \"DEPOSITION1\" on diagram \"Workflow Diagram\"",
+    "metadata": {
+      "keyword": "and",
+      "step_text": "I modify instance \"DEPOSITION1\" on diagram \"Workflow Diagram\"",
+      "source_feature": "63.021 Assembly Workflow.feature",
+      "entities": [
+        "Workflow Diagram",
+        "DEPOSITION1"
+      ],
+      "module": "assembly"
+    }
+  },
+  {
+    "id": "5d3a6502fcd9",
+    "text": "And I drag rework path from instance \"{Prefix}AWF01{Suffix}\" to instance \"INSPECT\" on diagram \"Workflow Diagram\"",
+    "metadata": {
+      "keyword": "and",
+      "step_text": "I drag rework path from instance \"{Prefix}AWF01{Suffix}\" to instance \"INSPECT\" on diagram \"Workflow Diagram\"",
+      "source_feature": "63.021 Assembly Workflow.feature",
+      "entities": [
+        "Workflow Diagram",
+        "{Prefix}AWF01{Suffix}",
+        "INSPECT"
+      ],
+      "module": "assembly"
+    }
+  },
+  {
+    "id": "025df7d0671a",
+    "text": "And I drag path from instance \"{Prefix}AWF01{Suffix}\" to instance \"DIFFUSION\" on diagram \"Workflow Diagram\"",
+    "metadata": {
+      "keyword": "and",
+      "step_text": "I drag path from instance \"{Prefix}AWF01{Suffix}\" to instance \"DIFFUSION\" on diagram \"Workflow Diagram\"",
+      "source_feature": "63.021 Assembly Workflow.feature",
+      "entities": [
+        "Workflow Diagram",
+        "DIFFUSION",
+        "{Prefix}AWF01{Suffix}"
+      ],
+      "module": "assembly"
+    }
+  },
+  {
+    "id": "7c47a3d7ac6b",
+    "text": "And I modify instance \"{Prefix}AWF01{Suffix}\" on diagram \"Workflow Diagram\"",
+    "metadata": {
+      "keyword": "and",
+      "step_text": "I modify instance \"{Prefix}AWF01{Suffix}\" on diagram \"Workflow Diagram\"",
+      "source_feature": "63.021 Assembly Workflow.feature",
+      "entities": [
+        "Workflow Diagram",
+        "{Prefix}AWF01{Suffix}"
+      ],
+      "module": "assembly"
+    }
+  },
+  {
+    "id": "17c6c5201ac4",
+    "text": "And I modify instance \"{Prefix}AWF01_A{Suffix}\" on diagram \"Workflow Diagram\"",
+    "metadata": {
+      "keyword": "and",
+      "step_text": "I modify instance \"{Prefix}AWF01_A{Suffix}\" on diagram \"Workflow Diagram\"",
+      "source_feature": "63.021 Assembly Workflow.feature",
+      "entities": [
+        "Workflow Diagram",
+        "{Prefix}AWF01_A{Suffix}"
+      ],
+      "module": "assembly"
+    }
+  },
+  {
+    "id": "12abc3489ac7",
+    "text": "And I click on \"Copy Rev\"",
+    "metadata": {
+      "keyword": "and",
+      "step_text": "I click on \"Copy Rev\"",
+      "source_feature": "63.021 Assembly Workflow.feature",
+      "entities": [
+        "Copy Rev"
+      ],
+      "module": "assembly"
+    }
+  },
+  {
+    "id": "718b60e6bac1",
+    "text": "And I populate popup \"Copy Rev\" with",
+    "metadata": {
+      "keyword": "and",
+      "step_text": "I populate popup \"Copy Rev\" with",
+      "source_feature": "63.021 Assembly Workflow.feature",
+      "entities": [
+        "Copy Rev"
+      ],
+      "module": "assembly"
+    }
+  },
+  {
+    "id": "fa06c35df4ac",
+    "text": "And I click on \"Cancel\" on popup \"Copy Rev\"",
+    "metadata": {
+      "keyword": "and",
+      "step_text": "I click on \"Cancel\" on popup \"Copy Rev\"",
+      "source_feature": "63.021 Assembly Workflow.feature",
+      "entities": [
+        "Cancel",
+        "Copy Rev"
+      ],
+      "module": "assembly"
+    }
+  },
+  {
+    "id": "85b40f6c5c0c",
+    "text": "And I click on \"Copy\" on popup \"Copy Rev\"",
+    "metadata": {
+      "keyword": "and",
+      "step_text": "I click on \"Copy\" on popup \"Copy Rev\"",
+      "source_feature": "63.021 Assembly Workflow.feature",
+      "entities": [
+        "Copy",
+        "Copy Rev"
+      ],
+      "module": "assembly"
+    }
+  },
+  {
+    "id": "9817aa87ca69",
+    "text": "Then I should see \"error\" message containing \"Assembly Workflow '{Prefix}AWF01{Suffix}' revision '3' already exists.\"",
+    "metadata": {
+      "keyword": "then",
+      "step_text": "I should see \"error\" message containing \"Assembly Workflow '{Prefix}AWF01{Suffix}' revision '3' already exists.\"",
+      "source_feature": "63.021 Assembly Workflow.feature",
+      "entities": [
+        "error",
+        "revision",
+        "Assembly Workflow '{Prefix}AWF01{Suffix}' revision '3' already exists.",
+        "assembly"
+      ],
+      "module": "assembly"
+    }
+  },
+  {
+    "id": "aa70fb89df61",
+    "text": "Then I should see \"success\" message containing \"New Assembly Workflow revision '{Prefix}AWF01{Suffix} (4)' added on...\"",
+    "metadata": {
+      "keyword": "then",
+      "step_text": "I should see \"success\" message containing \"New Assembly Workflow revision '{Prefix}AWF01{Suffix} (4)' added on...\"",
+      "source_feature": "63.021 Assembly Workflow.feature",
+      "entities": [
+        "revision",
+        "New Assembly Workflow revision '{Prefix}AWF01{Suffix} (4)' added on...",
+        "success",
+        "assembly"
+      ],
+      "module": "assembly"
+    }
+  },
+  {
+    "id": "49fe2d3eb6e9",
+    "text": "And I click on \"Copy\"",
+    "metadata": {
+      "keyword": "and",
+      "step_text": "I click on \"Copy\"",
+      "source_feature": "63.021 Assembly Workflow.feature",
+      "entities": [
+        "Copy"
+      ],
+      "module": "assembly"
+    }
+  },
+  {
+    "id": "ddacb1a89981",
+    "text": "And I populate popup \"Copy\" with",
+    "metadata": {
+      "keyword": "and",
+      "step_text": "I populate popup \"Copy\" with",
+      "source_feature": "63.021 Assembly Workflow.feature",
+      "entities": [
+        "Copy"
+      ],
+      "module": "assembly"
+    }
+  },
+  {
+    "id": "cb4ee1572e82",
+    "text": "And I click on \"Cancel\" on popup \"Copy\"",
+    "metadata": {
+      "keyword": "and",
+      "step_text": "I click on \"Cancel\" on popup \"Copy\"",
+      "source_feature": "63.021 Assembly Workflow.feature",
+      "entities": [
+        "Copy",
+        "Cancel"
+      ],
+      "module": "assembly"
+    }
+  },
+  {
+    "id": "724acebbda87",
+    "text": "And I click on \"Copy\" on popup \"Copy\"",
+    "metadata": {
+      "keyword": "and",
+      "step_text": "I click on \"Copy\" on popup \"Copy\"",
+      "source_feature": "63.021 Assembly Workflow.feature",
+      "entities": [
+        "Copy"
+      ],
+      "module": "assembly"
+    }
+  },
+  {
+    "id": "80b75cfc4ff0",
+    "text": "Then I should see \"success\" message containing \"Assembly Workflow '{Prefix}AWF02{Suffix} (1)*' added on...\"",
+    "metadata": {
+      "keyword": "then",
+      "step_text": "I should see \"success\" message containing \"Assembly Workflow '{Prefix}AWF02{Suffix} (1)*' added on...\"",
+      "source_feature": "63.021 Assembly Workflow.feature",
+      "entities": [
+        "Assembly Workflow '{Prefix}AWF02{Suffix} (1)*' added on...",
+        "success",
+        "assembly"
+      ],
+      "module": "assembly"
+    }
+  },
+  {
+    "id": "cff9509b06fb",
+    "text": "And I select path from instance \"Die Attach\" to instance \"DEPOSITION1\" on diagram \"Workflow Diagram\"",
+    "metadata": {
+      "keyword": "and",
+      "step_text": "I select path from instance \"Die Attach\" to instance \"DEPOSITION1\" on diagram \"Workflow Diagram\"",
+      "source_feature": "63.021 Assembly Workflow.feature",
+      "entities": [
+        "Workflow Diagram",
+        "DEPOSITION1",
+        "Die Attach"
+      ],
+      "module": "assembly"
+    }
+  },
+  {
+    "id": "916824be09d1",
+    "text": "And I click on \"Remove Item\"",
+    "metadata": {
+      "keyword": "and",
+      "step_text": "I click on \"Remove Item\"",
+      "source_feature": "63.021 Assembly Workflow.feature",
+      "entities": [
+        "Remove Item"
+      ],
+      "module": "assembly"
+    }
+  },
+  {
+    "id": "977c9a2c4639",
+    "text": "Then I should see \"error\" message containing \"Default Path is not set on the Workflow Step Die Attach\"",
+    "metadata": {
+      "keyword": "then",
+      "step_text": "I should see \"error\" message containing \"Default Path is not set on the Workflow Step Die Attach\"",
+      "source_feature": "63.021 Assembly Workflow.feature",
+      "entities": [
+        "error",
+        "Default Path is not set on the Workflow Step Die Attach"
+      ],
+      "module": "assembly"
+    }
+  },
+  {
+    "id": "bd9cbcccc52d",
+    "text": "And I click on \"Modify Element\"",
+    "metadata": {
+      "keyword": "and",
+      "step_text": "I click on \"Modify Element\"",
+      "source_feature": "63.021 Assembly Workflow.feature",
+      "entities": [
+        "Modify Element"
+      ],
+      "module": "assembly"
+    }
+  },
+  {
+    "id": "21f5253e4d88",
+    "text": "Then I should see popup \"Path Details\" with",
+    "metadata": {
+      "keyword": "then",
+      "step_text": "I should see popup \"Path Details\" with",
+      "source_feature": "63.021 Assembly Workflow.feature",
+      "entities": [
+        "Path Details"
+      ],
+      "module": "assembly"
+    }
+  },
+  {
+    "id": "7a82b6affc79",
+    "text": "And I delete instance \"DIFFUSION\" on diagram \"Workflow Diagram\"",
+    "metadata": {
+      "keyword": "and",
+      "step_text": "I delete instance \"DIFFUSION\" on diagram \"Workflow Diagram\"",
+      "source_feature": "63.021 Assembly Workflow.feature",
+      "entities": [
+        "Workflow Diagram",
+        "DIFFUSION"
+      ],
+      "module": "assembly"
+    }
+  },
+  {
+    "id": "ac291a6949e2",
+    "text": "Then I should see \"error\" message containing \"The Move Path 'DIFFUSION_1' cannot be deleted since it is in use by a PathSelector\"",
+    "metadata": {
+      "keyword": "then",
+      "step_text": "I should see \"error\" message containing \"The Move Path 'DIFFUSION_1' cannot be deleted since it is in use by a PathSelector\"",
+      "source_feature": "63.021 Assembly Workflow.feature",
+      "entities": [
+        "error",
+        "The Move Path 'DIFFUSION_1' cannot be deleted since it is in use by a PathSelector"
+      ],
+      "module": "assembly"
+    }
+  },
+  {
+    "id": "9d548035987b",
+    "text": "And I modify path from instance \"Die Attach\" to instance \"DEPOSITION1\" on diagram \"Workflow Diagram\"",
+    "metadata": {
+      "keyword": "and",
+      "step_text": "I modify path from instance \"Die Attach\" to instance \"DEPOSITION1\" on diagram \"Workflow Diagram\"",
+      "source_feature": "63.021 Assembly Workflow.feature",
+      "entities": [
+        "Workflow Diagram",
+        "DEPOSITION1",
+        "Die Attach"
+      ],
+      "module": "assembly"
+    }
+  },
+  {
+    "id": "033cbb626060",
+    "text": "And I click on \"Close\" on popup \"Path Details\"",
+    "metadata": {
+      "keyword": "and",
+      "step_text": "I click on \"Close\" on popup \"Path Details\"",
+      "source_feature": "63.021 Assembly Workflow.feature",
+      "entities": [
+        "Path Details",
+        "Close"
+      ],
+      "module": "assembly"
+    }
+  },
+  {
+    "id": "4c365fa8d832",
+    "text": "And I modify instance \"Die Attach\" on diagram \"Workflow Diagram\"",
+    "metadata": {
+      "keyword": "and",
+      "step_text": "I modify instance \"Die Attach\" on diagram \"Workflow Diagram\"",
+      "source_feature": "63.021 Assembly Workflow.feature",
+      "entities": [
+        "Workflow Diagram",
+        "Die Attach"
+      ],
+      "module": "assembly"
+    }
+  },
+  {
+    "id": "f97a59edbaab",
+    "text": "And I click on \"Close\" on popup \"Step Details\"",
+    "metadata": {
+      "keyword": "and",
+      "step_text": "I click on \"Close\" on popup \"Step Details\"",
+      "source_feature": "63.021 Assembly Workflow.feature",
+      "entities": [
+        "Step Details",
+        "Close"
+      ],
+      "module": "assembly"
+    }
+  },
+  {
+    "id": "2d3221f7892a",
+    "text": "Then I should see \"0\" rows in grid \"Path Selectors\" on popup \"Step Details\"",
+    "metadata": {
+      "keyword": "then",
+      "step_text": "I should see \"0\" rows in grid \"Path Selectors\" on popup \"Step Details\"",
+      "source_feature": "63.021 Assembly Workflow.feature",
+      "entities": [
+        "0",
+        "Path Selectors",
+        "Step Details"
+      ],
+      "module": "assembly"
+    }
+  },
+  {
+    "id": "d1a573603fd3",
+    "text": "Then I should see \"0\" rows in grid \"Rework Path Selectors\" on popup \"Step Details\"",
+    "metadata": {
+      "keyword": "then",
+      "step_text": "I should see \"0\" rows in grid \"Rework Path Selectors\" on popup \"Step Details\"",
+      "source_feature": "63.021 Assembly Workflow.feature",
+      "entities": [
+        "0",
+        "Step Details",
+        "Rework Path Selectors"
+      ],
+      "module": "assembly"
+    }
+  },
+  {
+    "id": "385447b0db00",
+    "text": "And I delete row \"1\" in grid \"Path Selectors\" on popup \"Step Details\"",
+    "metadata": {
+      "keyword": "and",
+      "step_text": "I delete row \"1\" in grid \"Path Selectors\" on popup \"Step Details\"",
+      "source_feature": "63.021 Assembly Workflow.feature",
+      "entities": [
+        "Path Selectors",
+        "1",
+        "Step Details"
+      ],
+      "module": "assembly"
+    }
+  },
+  {
+    "id": "403116c13195",
+    "text": "And I delete row \"1\" in grid \"Rework Path Selectors\" on popup \"Step Details\"",
+    "metadata": {
+      "keyword": "and",
+      "step_text": "I delete row \"1\" in grid \"Rework Path Selectors\" on popup \"Step Details\"",
+      "source_feature": "63.021 Assembly Workflow.feature",
+      "entities": [
+        "1",
+        "Step Details",
+        "Rework Path Selectors"
+      ],
+      "module": "assembly"
+    }
+  },
+  {
+    "id": "14fc4f68ea9e",
+    "text": "And I populate page \"Assembly Workflow\" with",
+    "metadata": {
+      "keyword": "and",
+      "step_text": "I populate page \"Assembly Workflow\" with",
+      "source_feature": "63.021 Assembly Workflow.feature",
+      "entities": [
+        "assembly",
+        "Assembly Workflow"
+      ],
+      "module": "assembly"
+    }
+  },
+  {
+    "id": "6d52ce6776f1",
+    "text": "Then I should see \"error\" message containing \"Assembly Workflow '{Prefix}AWF01{Suffix}' already exists.\"",
+    "metadata": {
+      "keyword": "then",
+      "step_text": "I should see \"error\" message containing \"Assembly Workflow '{Prefix}AWF01{Suffix}' already exists.\"",
+      "source_feature": "63.021 Assembly Workflow.feature",
+      "entities": [
+        "error",
+        "Assembly Workflow '{Prefix}AWF01{Suffix}' already exists.",
+        "assembly"
+      ],
+      "module": "assembly"
+    }
+  },
+  {
+    "id": "2c7102fe5357",
+    "text": "Then I should see \"error\" message containing \"A Revision can not be un-marked as the Revision of Record. Another Revision must be set to the Revision of Record.\"",
+    "metadata": {
+      "keyword": "then",
+      "step_text": "I should see \"error\" message containing \"A Revision can not be un-marked as the Revision of Record. Another Revision must be set to the Revision of Record.\"",
+      "source_feature": "63.021 Assembly Workflow.feature",
+      "entities": [
+        "error",
+        "revision",
+        "A Revision can not be un-marked as the Revision of Record. Another Revision must be set to the Revision of Record."
+      ],
+      "module": "assembly"
+    }
+  },
+  {
+    "id": "417bf9a70dd3",
+    "text": "Then I should see \"success\" message containing \"Assembly Workflow '{Prefix}AWF01{Suffix} (2)*' updated on...\"",
+    "metadata": {
+      "keyword": "then",
+      "step_text": "I should see \"success\" message containing \"Assembly Workflow '{Prefix}AWF01{Suffix} (2)*' updated on...\"",
+      "source_feature": "63.021 Assembly Workflow.feature",
+      "entities": [
+        "success",
+        "assembly",
+        "Assembly Workflow '{Prefix}AWF01{Suffix} (2)*' updated on..."
+      ],
+      "module": "assembly"
+    }
+  },
+  {
+    "id": "3d4109216686",
+    "text": "And I click on \"Delete Rev\"",
+    "metadata": {
+      "keyword": "and",
+      "step_text": "I click on \"Delete Rev\"",
+      "source_feature": "63.021 Assembly Workflow.feature",
+      "entities": [
+        "Delete Rev"
+      ],
+      "module": "assembly"
+    }
+  },
+  {
+    "id": "c4d9d2f16858",
+    "text": "And I click on \"Cancel\" on popup \"Delete\"",
+    "metadata": {
+      "keyword": "and",
+      "step_text": "I click on \"Cancel\" on popup \"Delete\"",
+      "source_feature": "63.021 Assembly Workflow.feature",
+      "entities": [
+        "Delete",
+        "Cancel"
+      ],
+      "module": "assembly"
+    }
+  },
+  {
+    "id": "461b4f18fae4",
+    "text": "And I click on \"Delete\" on popup \"Delete\"",
+    "metadata": {
+      "keyword": "and",
+      "step_text": "I click on \"Delete\" on popup \"Delete\"",
+      "source_feature": "63.021 Assembly Workflow.feature",
+      "entities": [
+        "Delete"
+      ],
+      "module": "assembly"
+    }
+  },
+  {
+    "id": "d71fd8d4af94",
+    "text": "Then I should see \"success\" message containing \"Assembly Workflow '{Prefix}AWF01{Suffix} (3)' deleted on...\"",
+    "metadata": {
+      "keyword": "then",
+      "step_text": "I should see \"success\" message containing \"Assembly Workflow '{Prefix}AWF01{Suffix} (3)' deleted on...\"",
+      "source_feature": "63.021 Assembly Workflow.feature",
+      "entities": [
+        "Assembly Workflow '{Prefix}AWF01{Suffix} (3)' deleted on...",
+        "success",
+        "assembly"
+      ],
+      "module": "assembly"
+    }
+  },
+  {
+    "id": "d4c4c31701ec",
+    "text": "And I click on \"Delete All\"",
+    "metadata": {
+      "keyword": "and",
+      "step_text": "I click on \"Delete All\"",
+      "source_feature": "63.021 Assembly Workflow.feature",
+      "entities": [
+        "Delete All"
+      ],
+      "module": "assembly"
+    }
+  },
+  {
+    "id": "61c7801eaddd",
+    "text": "Then I should see \"success\" message containing \"All revisions for Assembly Workflow '{Prefix}AWF02{Suffix}' deleted on\"",
+    "metadata": {
+      "keyword": "then",
+      "step_text": "I should see \"success\" message containing \"All revisions for Assembly Workflow '{Prefix}AWF02{Suffix}' deleted on\"",
+      "source_feature": "63.021 Assembly Workflow.feature",
+      "entities": [
+        "revision",
+        "All revisions for Assembly Workflow '{Prefix}AWF02{Suffix}' deleted on",
+        "success",
+        "assembly"
+      ],
+      "module": "assembly"
+    }
+  },
+  {
+    "id": "18d13600a709",
+    "text": "Then I should see \"success\" message containing \"Assembly Workflow '{Prefix}AWF02{Suffix} (1)*' added on\"",
+    "metadata": {
+      "keyword": "then",
+      "step_text": "I should see \"success\" message containing \"Assembly Workflow '{Prefix}AWF02{Suffix} (1)*' added on\"",
+      "source_feature": "63.021 Assembly Workflow.feature",
+      "entities": [
+        "Assembly Workflow '{Prefix}AWF02{Suffix} (1)*' added on",
+        "success",
+        "assembly"
+      ],
+      "module": "assembly"
+    }
+  },
+  {
+    "id": "78e6ad3e1cec",
+    "text": "Then I should see section \"Last Change Information\" with",
+    "metadata": {
+      "keyword": "then",
+      "step_text": "I should see section \"Last Change Information\" with",
+      "source_feature": "63.021 Assembly Workflow.feature",
+      "entities": [
+        "Last Change Information"
+      ],
+      "module": "assembly"
+    }
+  },
+  {
+    "id": "7903776a2b2f",
+    "text": "Then I should see \"success\" message containing \"Assembly Workflow '{Prefix}AWF01{Suffix} (4)' updated on...\"",
+    "metadata": {
+      "keyword": "then",
+      "step_text": "I should see \"success\" message containing \"Assembly Workflow '{Prefix}AWF01{Suffix} (4)' updated on...\"",
+      "source_feature": "63.021 Assembly Workflow.feature",
+      "entities": [
+        "Assembly Workflow '{Prefix}AWF01{Suffix} (4)' updated on...",
+        "success",
+        "assembly"
+      ],
+      "module": "assembly"
+    }
+  },
+  {
+    "id": "fa5bf5298d09",
+    "text": "And I should see path from instance \"Die Attach\" to instance \"DIFFUSION\" on diagram \"Workflow Diagram\"",
+    "metadata": {
+      "keyword": "and",
+      "step_text": "I should see path from instance \"Die Attach\" to instance \"DIFFUSION\" on diagram \"Workflow Diagram\"",
+      "source_feature": "63.021 Assembly Workflow.feature",
+      "entities": [
+        "Workflow Diagram",
+        "Die Attach",
+        "DIFFUSION"
+      ],
+      "module": "assembly"
+    }
+  },
+  {
+    "id": "0afaea06785f",
+    "text": "And I should see alternate path from instance \"Die Attach\" to instance \"DEPOSITION1\" on diagram \"Workflow Diagram\"",
+    "metadata": {
+      "keyword": "and",
+      "step_text": "I should see alternate path from instance \"Die Attach\" to instance \"DEPOSITION1\" on diagram \"Workflow Diagram\"",
+      "source_feature": "63.021 Assembly Workflow.feature",
+      "entities": [
+        "Workflow Diagram",
+        "DEPOSITION1",
+        "Die Attach"
+      ],
+      "module": "assembly"
+    }
+  },
+  {
+    "id": "33de8fe5e35f",
+    "text": "And I modify instance \"INSPECT\" on diagram \"Workflow Diagram\"",
+    "metadata": {
+      "keyword": "and",
+      "step_text": "I modify instance \"INSPECT\" on diagram \"Workflow Diagram\"",
+      "source_feature": "63.021 Assembly Workflow.feature",
+      "entities": [
+        "Workflow Diagram",
+        "INSPECT"
+      ],
+      "module": "assembly"
+    }
+  },
+  {
+    "id": "672e95fe2331",
+    "text": "And I click on \"Audit Trail\"",
+    "metadata": {
+      "keyword": "and",
+      "step_text": "I click on \"Audit Trail\"",
+      "source_feature": "63.021 Assembly Workflow.feature",
+      "entities": [
+        "Audit Trail"
+      ],
+      "module": "assembly"
+    }
+  },
+  {
+    "id": "e39baefb5406",
+    "text": "Then I should see popup \"Modeling Audit Trail\" with",
+    "metadata": {
+      "keyword": "then",
+      "step_text": "I should see popup \"Modeling Audit Trail\" with",
+      "source_feature": "63.021 Assembly Workflow.feature",
+      "entities": [
+        "Modeling Audit Trail"
+      ],
+      "module": "assembly"
+    }
+  },
+  {
+    "id": "7825b904caaa",
+    "text": "And I should see grid \"Modeling Audit Trail Grid\" on popup \"Modeling Audit Trail\" with",
+    "metadata": {
+      "keyword": "and",
+      "step_text": "I should see grid \"Modeling Audit Trail Grid\" on popup \"Modeling Audit Trail\" with",
+      "source_feature": "63.021 Assembly Workflow.feature",
+      "entities": [
+        "Modeling Audit Trail Grid",
+        "Modeling Audit Trail"
+      ],
+      "module": "assembly"
+    }
+  },
+  {
+    "id": "7d3e4b3711b5",
+    "text": "And I select \"Back Grind Workflow\" in tree menu \"All Maint\"",
+    "metadata": {
+      "keyword": "and",
+      "step_text": "I select \"Back Grind Workflow\" in tree menu \"All Maint\"",
+      "source_feature": "63.035 Back Grind Workflow.feature",
+      "entities": [
+        "Back Grind Workflow",
+        "All Maint"
+      ],
+      "module": "back"
+    }
+  },
+  {
+    "id": "1ea6f836d3fb",
+    "text": "Then I should see page \"Back Grind Workflow\" with",
+    "metadata": {
+      "keyword": "then",
+      "step_text": "I should see page \"Back Grind Workflow\" with",
+      "source_feature": "63.035 Back Grind Workflow.feature",
+      "entities": [
+        "Back Grind Workflow"
+      ],
+      "module": "back"
+    }
+  },
+  {
+    "id": "82f8be17af23",
+    "text": "And I should see section \"Details\" collapsed",
+    "metadata": {
+      "keyword": "and",
+      "step_text": "I should see section \"Details\" collapsed",
+      "source_feature": "63.035 Back Grind Workflow.feature",
+      "entities": [
+        "Details"
+      ],
+      "module": "back"
+    }
+  },
+  {
+    "id": "88bd5c09bae9",
+    "text": "And I should see every section expanded",
+    "metadata": {
+      "keyword": "and",
+      "step_text": "I should see every section expanded",
+      "source_feature": "63.035 Back Grind Workflow.feature",
+      "entities": [],
+      "module": "back"
+    }
+  },
+  {
+    "id": "2433ed0b18cc",
+    "text": "And I close modeling page \"Back Grind Workflow\"",
+    "metadata": {
+      "keyword": "and",
+      "step_text": "I close modeling page \"Back Grind Workflow\"",
+      "source_feature": "63.035 Back Grind Workflow.feature",
+      "entities": [
+        "Back Grind Workflow"
+      ],
+      "module": "back"
+    }
+  },
+  {
+    "id": "6abcd3fa729b",
+    "text": "Then I should see \"success\" message containing \"Back Grind Workflow '{Prefix}DescCharLim{Suffix} (1)*' added on...\"",
+    "metadata": {
+      "keyword": "then",
+      "step_text": "I should see \"success\" message containing \"Back Grind Workflow '{Prefix}DescCharLim{Suffix} (1)*' added on...\"",
+      "source_feature": "63.035 Back Grind Workflow.feature",
+      "entities": [
+        "success",
+        "Back Grind Workflow '{Prefix}DescCharLim{Suffix} (1)*' added on..."
+      ],
+      "module": "back"
+    }
+  },
+  {
+    "id": "2857d7c7ac0c",
+    "text": "Then I should see \"success\" message containing \"Back Grind Workflow '{Prefix}NotesCharLim{Suffix} (1)*' added on...\"",
+    "metadata": {
+      "keyword": "then",
+      "step_text": "I should see \"success\" message containing \"Back Grind Workflow '{Prefix}NotesCharLim{Suffix} (1)*' added on...\"",
+      "source_feature": "63.035 Back Grind Workflow.feature",
+      "entities": [
+        "success",
+        "Back Grind Workflow '{Prefix}NotesCharLim{Suffix} (1)*' added on..."
+      ],
+      "module": "back"
+    }
+  },
+  {
+    "id": "9e4f9c1b1218",
+    "text": "Then I should see \"success\" message containing \"Back Grind Workflow '{Prefix}BGWF01{Suffix} (1)*' added on...\"",
+    "metadata": {
+      "keyword": "then",
+      "step_text": "I should see \"success\" message containing \"Back Grind Workflow '{Prefix}BGWF01{Suffix} (1)*' added on...\"",
+      "source_feature": "63.035 Back Grind Workflow.feature",
+      "entities": [
+        "Back Grind Workflow '{Prefix}BGWF01{Suffix} (1)*' added on...",
+        "success"
+      ],
+      "module": "back"
+    }
+  },
+  {
+    "id": "aa2021cf35a2",
+    "text": "Then I should see \"warning\" message containing \"- Required field Back Grind Workflow is not entered\"",
+    "metadata": {
+      "keyword": "then",
+      "step_text": "I should see \"warning\" message containing \"- Required field Back Grind Workflow is not entered\"",
+      "source_feature": "63.035 Back Grind Workflow.feature",
+      "entities": [
+        "- Required field Back Grind Workflow is not entered",
+        "warning"
+      ],
+      "module": "back"
+    }
+  },
+  {
+    "id": "c30780a1ef5b",
+    "text": "Then I should see \"error\" message containing \"Evaluation error: field 'StepType' cannot be accessed through null object reference at CDO 'BackGrindWorkflowMaint' in expression '(ObjectToChange.FirstStep.StepType = 1) AND (ObjectToChange.FirstStep.Spec.ObjectCategory <> 'SCHEDULED') AND (ObjectToChange.FirstStep.Spec.ObjectCategory <> 'WIP')'\"",
+    "metadata": {
+      "keyword": "then",
+      "step_text": "I should see \"error\" message containing \"Evaluation error: field 'StepType' cannot be accessed through null object reference at CDO 'BackGrindWorkflowMaint' in expression '(ObjectToChange.FirstStep.StepType = 1) AND (ObjectToChange.FirstStep.Spec.ObjectCategory <> 'SCHEDULED') AND (ObjectToChange.FirstStep.Spec.ObjectCategory <> 'WIP')'\"",
+      "source_feature": "63.035 Back Grind Workflow.feature",
+      "entities": [
+        "error",
+        "Evaluation error: field 'StepType' cannot be accessed through null object reference at CDO 'BackGrindWorkflowMaint' in expression '(ObjectToChange.FirstStep.StepType = 1) AND (ObjectToChange.FirstStep.Spec.ObjectCategory <> 'SCHEDULED') AND (ObjectToChange.FirstStep.Spec.ObjectCategory <> 'WIP')'"
+      ],
+      "module": "back"
+    }
+  },
+  {
+    "id": "6f1d7cf04678",
+    "text": "And I lock \"Back Grind Workflow\" \"{Prefix}DescCharLim{Suffix}:1\"",
+    "metadata": {
+      "keyword": "and",
+      "step_text": "I lock \"Back Grind Workflow\" \"{Prefix}DescCharLim{Suffix}:1\"",
+      "source_feature": "63.035 Back Grind Workflow.feature",
+      "entities": [
+        "Back Grind Workflow",
+        "{Prefix}DescCharLim{Suffix}:1"
+      ],
+      "module": "back"
+    }
+  },
+  {
+    "id": "38ad80081589",
+    "text": "Then I should see \"success\" message containing \"Back Grind Workflow '{Prefix}DescCharLim{Suffix} (1)*' updated on...\"",
+    "metadata": {
+      "keyword": "then",
+      "step_text": "I should see \"success\" message containing \"Back Grind Workflow '{Prefix}DescCharLim{Suffix} (1)*' updated on...\"",
+      "source_feature": "63.035 Back Grind Workflow.feature",
+      "entities": [
+        "Back Grind Workflow '{Prefix}DescCharLim{Suffix} (1)*' updated on...",
+        "success"
+      ],
+      "module": "back"
+    }
+  },
+  {
+    "id": "99ce775a5d6b",
+    "text": "And I unlock \"Back Grind Workflow\" \"{Prefix}DescCharLim{Suffix}:1\"",
+    "metadata": {
+      "keyword": "and",
+      "step_text": "I unlock \"Back Grind Workflow\" \"{Prefix}DescCharLim{Suffix}:1\"",
+      "source_feature": "63.035 Back Grind Workflow.feature",
+      "entities": [
+        "Back Grind Workflow",
+        "{Prefix}DescCharLim{Suffix}:1"
+      ],
+      "module": "back"
+    }
+  },
+  {
+    "id": "644dec832150",
+    "text": "Then I should see \"success\" message containing \"Back Grind Workflow '{Prefix}DescCharLimA{Suffix} (1A)*' updated on...\"",
+    "metadata": {
+      "keyword": "then",
+      "step_text": "I should see \"success\" message containing \"Back Grind Workflow '{Prefix}DescCharLimA{Suffix} (1A)*' updated on...\"",
+      "source_feature": "63.035 Back Grind Workflow.feature",
+      "entities": [
+        "success",
+        "Back Grind Workflow '{Prefix}DescCharLimA{Suffix} (1A)*' updated on..."
+      ],
+      "module": "back"
+    }
+  },
+  {
+    "id": "f48e6f9a2812",
+    "text": "Then I should see \"success\" message containing \"Back Grind Workflow '{Prefix}$$$$$$$$$$${Suffix} ($$$$$)*' added on...\"",
+    "metadata": {
+      "keyword": "then",
+      "step_text": "I should see \"success\" message containing \"Back Grind Workflow '{Prefix}$$$$$$$$$$${Suffix} ($$$$$)*' added on...\"",
+      "source_feature": "63.035 Back Grind Workflow.feature",
+      "entities": [
+        "Back Grind Workflow '{Prefix}$$$$$$$$$$${Suffix} ($$$$$)*' added on...",
+        "success"
+      ],
+      "module": "back"
+    }
+  },
+  {
+    "id": "5890ac2bda41",
+    "text": "Then I should see \"success\" message containing \"New Back Grind Workflow revision '{Prefix}BGWF01{Suffix} (2)' added on...\"",
+    "metadata": {
+      "keyword": "then",
+      "step_text": "I should see \"success\" message containing \"New Back Grind Workflow revision '{Prefix}BGWF01{Suffix} (2)' added on...\"",
+      "source_feature": "63.035 Back Grind Workflow.feature",
+      "entities": [
+        "New Back Grind Workflow revision '{Prefix}BGWF01{Suffix} (2)' added on...",
+        "revision",
+        "success"
+      ],
+      "module": "back"
+    }
+  },
+  {
+    "id": "96a3ddf4fe65",
+    "text": "And I drag instance \"{Prefix}BGWF01{Suffix}:1\" from Workflows on diagram \"Workflow Diagram\"",
+    "metadata": {
+      "keyword": "and",
+      "step_text": "I drag instance \"{Prefix}BGWF01{Suffix}:1\" from Workflows on diagram \"Workflow Diagram\"",
+      "source_feature": "63.035 Back Grind Workflow.feature",
+      "entities": [
+        "Workflow Diagram",
+        "{Prefix}BGWF01{Suffix}:1"
+      ],
+      "module": "back"
+    }
+  },
+  {
+    "id": "8d791be6530c",
+    "text": "And I drag path from instance \"INSPECT\" to instance \"{Prefix}BGWF01{Suffix}\" on diagram \"Workflow Diagram\"",
+    "metadata": {
+      "keyword": "and",
+      "step_text": "I drag path from instance \"INSPECT\" to instance \"{Prefix}BGWF01{Suffix}\" on diagram \"Workflow Diagram\"",
+      "source_feature": "63.035 Back Grind Workflow.feature",
+      "entities": [
+        "Workflow Diagram",
+        "{Prefix}BGWF01{Suffix}",
+        "INSPECT"
+      ],
+      "module": "back"
+    }
+  },
+  {
+    "id": "f5d23375e0e2",
+    "text": "Then I should see \"success\" message containing \"New Back Grind Workflow revision '{Prefix}BGWF01{Suffix} (3)' added on...\"",
+    "metadata": {
+      "keyword": "then",
+      "step_text": "I should see \"success\" message containing \"New Back Grind Workflow revision '{Prefix}BGWF01{Suffix} (3)' added on...\"",
+      "source_feature": "63.035 Back Grind Workflow.feature",
+      "entities": [
+        "revision",
+        "New Back Grind Workflow revision '{Prefix}BGWF01{Suffix} (3)' added on...",
+        "success"
+      ],
+      "module": "back"
+    }
+  },
+  {
+    "id": "d0b6a4e88197",
+    "text": "And I delete path from instance \"INSPECT\" to instance \"{Prefix}BGWF01{Suffix}\" on diagram \"Workflow Diagram\"",
+    "metadata": {
+      "keyword": "and",
+      "step_text": "I delete path from instance \"INSPECT\" to instance \"{Prefix}BGWF01{Suffix}\" on diagram \"Workflow Diagram\"",
+      "source_feature": "63.035 Back Grind Workflow.feature",
+      "entities": [
+        "Workflow Diagram",
+        "{Prefix}BGWF01{Suffix}",
+        "INSPECT"
+      ],
+      "module": "back"
+    }
+  },
+  {
+    "id": "8b13eeba8b57",
+    "text": "Then I should see \"success\" message containing \"Back Grind Workflow '{Prefix}BGWF01{Suffix} (3)' updated on...\"",
+    "metadata": {
+      "keyword": "then",
+      "step_text": "I should see \"success\" message containing \"Back Grind Workflow '{Prefix}BGWF01{Suffix} (3)' updated on...\"",
+      "source_feature": "63.035 Back Grind Workflow.feature",
+      "entities": [
+        "success",
+        "Back Grind Workflow '{Prefix}BGWF01{Suffix} (3)' updated on..."
+      ],
+      "module": "back"
+    }
+  },
+  {
+    "id": "69265eab9081",
+    "text": "And I modify path from instance \"INSPECT\" to instance \"{Prefix}BGWF01{Suffix}\" on diagram \"Workflow Diagram\"",
+    "metadata": {
+      "keyword": "and",
+      "step_text": "I modify path from instance \"INSPECT\" to instance \"{Prefix}BGWF01{Suffix}\" on diagram \"Workflow Diagram\"",
+      "source_feature": "63.035 Back Grind Workflow.feature",
+      "entities": [
+        "Workflow Diagram",
+        "{Prefix}BGWF01{Suffix}",
+        "INSPECT"
+      ],
+      "module": "back"
+    }
+  },
+  {
+    "id": "0b896409343b",
+    "text": "And I drag rework path from instance \"{Prefix}BGWF01{Suffix}\" to instance \"INSPECT\" on diagram \"Workflow Diagram\"",
+    "metadata": {
+      "keyword": "and",
+      "step_text": "I drag rework path from instance \"{Prefix}BGWF01{Suffix}\" to instance \"INSPECT\" on diagram \"Workflow Diagram\"",
+      "source_feature": "63.035 Back Grind Workflow.feature",
+      "entities": [
+        "Workflow Diagram",
+        "{Prefix}BGWF01{Suffix}",
+        "INSPECT"
+      ],
+      "module": "back"
+    }
+  },
+  {
+    "id": "c69d5153dfdc",
+    "text": "And I drag path from instance \"{Prefix}BGWF01{Suffix}\" to instance \"DIFFUSION\" on diagram \"Workflow Diagram\"",
+    "metadata": {
+      "keyword": "and",
+      "step_text": "I drag path from instance \"{Prefix}BGWF01{Suffix}\" to instance \"DIFFUSION\" on diagram \"Workflow Diagram\"",
+      "source_feature": "63.035 Back Grind Workflow.feature",
+      "entities": [
+        "Workflow Diagram",
+        "{Prefix}BGWF01{Suffix}",
+        "DIFFUSION"
+      ],
+      "module": "back"
+    }
+  },
+  {
+    "id": "e140e2c798e6",
+    "text": "And I modify instance \"{Prefix}BGWF01{Suffix}\" on diagram \"Workflow Diagram\"",
+    "metadata": {
+      "keyword": "and",
+      "step_text": "I modify instance \"{Prefix}BGWF01{Suffix}\" on diagram \"Workflow Diagram\"",
+      "source_feature": "63.035 Back Grind Workflow.feature",
+      "entities": [
+        "Workflow Diagram",
+        "{Prefix}BGWF01{Suffix}"
+      ],
+      "module": "back"
+    }
+  },
+  {
+    "id": "7d408b7a0584",
+    "text": "And I modify instance \"{Prefix}BGWF01{Suffix}_A\" on diagram \"Workflow Diagram\"",
+    "metadata": {
+      "keyword": "and",
+      "step_text": "I modify instance \"{Prefix}BGWF01{Suffix}_A\" on diagram \"Workflow Diagram\"",
+      "source_feature": "63.035 Back Grind Workflow.feature",
+      "entities": [
+        "{Prefix}BGWF01{Suffix}_A",
+        "Workflow Diagram"
+      ],
+      "module": "back"
+    }
+  },
+  {
+    "id": "94dd403df594",
+    "text": "Then I should see \"error\" message containing \"Back Grind Workflow '{Prefix}BGWF01{Suffix}' revision '3' already exists.\"",
+    "metadata": {
+      "keyword": "then",
+      "step_text": "I should see \"error\" message containing \"Back Grind Workflow '{Prefix}BGWF01{Suffix}' revision '3' already exists.\"",
+      "source_feature": "63.035 Back Grind Workflow.feature",
+      "entities": [
+        "error",
+        "revision",
+        "Back Grind Workflow '{Prefix}BGWF01{Suffix}' revision '3' already exists."
+      ],
+      "module": "back"
+    }
+  },
+  {
+    "id": "74d62ba05f49",
+    "text": "Then I should see \"success\" message containing \"New Back Grind Workflow revision '{Prefix}BGWF01{Suffix} (4)' added on...\"",
+    "metadata": {
+      "keyword": "then",
+      "step_text": "I should see \"success\" message containing \"New Back Grind Workflow revision '{Prefix}BGWF01{Suffix} (4)' added on...\"",
+      "source_feature": "63.035 Back Grind Workflow.feature",
+      "entities": [
+        "revision",
+        "success",
+        "New Back Grind Workflow revision '{Prefix}BGWF01{Suffix} (4)' added on..."
+      ],
+      "module": "back"
+    }
+  },
+  {
+    "id": "c81332e04133",
+    "text": "Then I should see \"success\" message containing \"Back Grind Workflow '{Prefix}BGWF02{Suffix} (1)*' added on...\"",
+    "metadata": {
+      "keyword": "then",
+      "step_text": "I should see \"success\" message containing \"Back Grind Workflow '{Prefix}BGWF02{Suffix} (1)*' added on...\"",
+      "source_feature": "63.035 Back Grind Workflow.feature",
+      "entities": [
+        "success",
+        "Back Grind Workflow '{Prefix}BGWF02{Suffix} (1)*' added on..."
+      ],
+      "module": "back"
+    }
+  },
+  {
+    "id": "ef3e3f3b0393",
+    "text": "And I populate page \"Back Grind Workflow\" with",
+    "metadata": {
+      "keyword": "and",
+      "step_text": "I populate page \"Back Grind Workflow\" with",
+      "source_feature": "63.035 Back Grind Workflow.feature",
+      "entities": [
+        "Back Grind Workflow"
+      ],
+      "module": "back"
+    }
+  },
+  {
+    "id": "2d43491dc001",
+    "text": "Then I should see \"error\" message containing \"Back Grind Workflow '{Prefix}BGWF01{Suffix}' already exists.\"",
+    "metadata": {
+      "keyword": "then",
+      "step_text": "I should see \"error\" message containing \"Back Grind Workflow '{Prefix}BGWF01{Suffix}' already exists.\"",
+      "source_feature": "63.035 Back Grind Workflow.feature",
+      "entities": [
+        "error",
+        "Back Grind Workflow '{Prefix}BGWF01{Suffix}' already exists."
+      ],
+      "module": "back"
+    }
+  },
+  {
+    "id": "4b7772e5d19b",
+    "text": "Then I should see \"success\" message containing \"Back Grind Workflow '{Prefix}BGWF01{Suffix} (2)*' updated on...\"",
+    "metadata": {
+      "keyword": "then",
+      "step_text": "I should see \"success\" message containing \"Back Grind Workflow '{Prefix}BGWF01{Suffix} (2)*' updated on...\"",
+      "source_feature": "63.035 Back Grind Workflow.feature",
+      "entities": [
+        "success",
+        "Back Grind Workflow '{Prefix}BGWF01{Suffix} (2)*' updated on..."
+      ],
+      "module": "back"
+    }
+  },
+  {
+    "id": "6aca3e6776de",
+    "text": "Then I should see \"success\" message containing \"Back Grind Workflow '{Prefix}BGWF01{Suffix} (3)' deleted on...\"",
+    "metadata": {
+      "keyword": "then",
+      "step_text": "I should see \"success\" message containing \"Back Grind Workflow '{Prefix}BGWF01{Suffix} (3)' deleted on...\"",
+      "source_feature": "63.035 Back Grind Workflow.feature",
+      "entities": [
+        "Back Grind Workflow '{Prefix}BGWF01{Suffix} (3)' deleted on...",
+        "success"
+      ],
+      "module": "back"
+    }
+  },
+  {
+    "id": "edfc0e8092d6",
+    "text": "Then I should see \"success\" message containing \"All revisions for Back Grind Workflow '{Prefix}BGWF02{Suffix}' deleted on\"",
+    "metadata": {
+      "keyword": "then",
+      "step_text": "I should see \"success\" message containing \"All revisions for Back Grind Workflow '{Prefix}BGWF02{Suffix}' deleted on\"",
+      "source_feature": "63.035 Back Grind Workflow.feature",
+      "entities": [
+        "revision",
+        "success",
+        "All revisions for Back Grind Workflow '{Prefix}BGWF02{Suffix}' deleted on"
+      ],
+      "module": "back"
+    }
+  },
+  {
+    "id": "9bff5264591e",
+    "text": "Then I should see \"success\" message containing \"Back Grind Workflow '{Prefix}BGWF02{Suffix} (1)*' added on\"",
+    "metadata": {
+      "keyword": "then",
+      "step_text": "I should see \"success\" message containing \"Back Grind Workflow '{Prefix}BGWF02{Suffix} (1)*' added on\"",
+      "source_feature": "63.035 Back Grind Workflow.feature",
+      "entities": [
+        "success",
+        "Back Grind Workflow '{Prefix}BGWF02{Suffix} (1)*' added on"
+      ],
+      "module": "back"
+    }
+  },
+  {
+    "id": "8f47cb592070",
+    "text": "Then I should see \"success\" message containing \"Back Grind Workflow '{Prefix}BGWF01{Suffix} (4)' updated on...\"",
+    "metadata": {
+      "keyword": "then",
+      "step_text": "I should see \"success\" message containing \"Back Grind Workflow '{Prefix}BGWF01{Suffix} (4)' updated on...\"",
+      "source_feature": "63.035 Back Grind Workflow.feature",
+      "entities": [
+        "success",
+        "Back Grind Workflow '{Prefix}BGWF01{Suffix} (4)' updated on..."
+      ],
+      "module": "back"
+    }
+  },
+  {
+    "id": "1b342acf5cea",
+    "text": "Then I should see path from instance \"Die Attach\" to instance \"DIFFUSION\" on diagram \"Workflow Diagram\"",
+    "metadata": {
+      "keyword": "then",
+      "step_text": "I should see path from instance \"Die Attach\" to instance \"DIFFUSION\" on diagram \"Workflow Diagram\"",
+      "source_feature": "63.035 Back Grind Workflow.feature",
+      "entities": [
+        "Workflow Diagram",
+        "Die Attach",
+        "DIFFUSION"
+      ],
+      "module": "back"
+    }
+  },
+  {
+    "id": "7b5613997fcf",
+    "text": "And I delete instance \"Die Attach\" on diagram \"Workflow Diagram\"",
+    "metadata": {
+      "keyword": "and",
+      "step_text": "I delete instance \"Die Attach\" on diagram \"Workflow Diagram\"",
+      "source_feature": "63.035 Back Grind Workflow.feature",
+      "entities": [
+        "Workflow Diagram",
+        "Die Attach"
+      ],
+      "module": "back"
+    }
+  },
+  {
+    "id": "80597891f81e",
+    "text": "And I should see rework path from instance \"DEPOSITION1\" to instance \"Die Attach\" on diagram \"Workflow Diagram\"",
+    "metadata": {
+      "keyword": "and",
+      "step_text": "I should see rework path from instance \"DEPOSITION1\" to instance \"Die Attach\" on diagram \"Workflow Diagram\"",
+      "source_feature": "63.035 Back Grind Workflow.feature",
+      "entities": [
+        "Workflow Diagram",
+        "DEPOSITION1",
+        "Die Attach"
+      ],
+      "module": "back"
+    }
+  },
+  {
+    "id": "567d50b2859f",
+    "text": "And I should see rework path from instance \"INSPECT\" to instance \"Die Attach\" on diagram \"Workflow Diagram\"",
+    "metadata": {
+      "keyword": "and",
+      "step_text": "I should see rework path from instance \"INSPECT\" to instance \"Die Attach\" on diagram \"Workflow Diagram\"",
+      "source_feature": "63.035 Back Grind Workflow.feature",
+      "entities": [
+        "Workflow Diagram",
+        "Die Attach",
+        "INSPECT"
+      ],
+      "module": "back"
+    }
+  },
+  {
+    "id": "4b9248a80ee5",
+    "text": "And I select \"Die Bank Workflow\" in tree menu \"All Maint\"",
+    "metadata": {
+      "keyword": "and",
+      "step_text": "I select \"Die Bank Workflow\" in tree menu \"All Maint\"",
+      "source_feature": "63.076 Die Bank Workflow.feature",
+      "entities": [
+        "Die Bank Workflow",
+        "All Maint"
+      ],
+      "module": "die"
+    }
+  },
+  {
+    "id": "3ca3bd40305e",
+    "text": "Then I should see page \"Die Bank Workflow\" with",
+    "metadata": {
+      "keyword": "then",
+      "step_text": "I should see page \"Die Bank Workflow\" with",
+      "source_feature": "63.076 Die Bank Workflow.feature",
+      "entities": [
+        "Die Bank Workflow"
+      ],
+      "module": "die"
+    }
+  },
+  {
+    "id": "547f50a61372",
+    "text": "And I close modeling page \"Die Bank Workflow\"",
+    "metadata": {
+      "keyword": "and",
+      "step_text": "I close modeling page \"Die Bank Workflow\"",
+      "source_feature": "63.076 Die Bank Workflow.feature",
+      "entities": [
+        "Die Bank Workflow"
+      ],
+      "module": "die"
+    }
+  },
+  {
+    "id": "d1c984e3cb11",
+    "text": "And I drag instance \"DBINV01:1\" from Specs on diagram \"Workflow Diagram\"",
+    "metadata": {
+      "keyword": "and",
+      "step_text": "I drag instance \"DBINV01:1\" from Specs on diagram \"Workflow Diagram\"",
+      "source_feature": "63.076 Die Bank Workflow.feature",
+      "entities": [
+        "Workflow Diagram",
+        "DBINV01:1"
+      ],
+      "module": "die"
+    }
+  },
+  {
+    "id": "2f64b85f4b78",
+    "text": "Then I should see \"success\" message containing \"Die Bank Workflow '{Prefix}DescCharLim{Suffix} (1)*' added on...\"",
+    "metadata": {
+      "keyword": "then",
+      "step_text": "I should see \"success\" message containing \"Die Bank Workflow '{Prefix}DescCharLim{Suffix} (1)*' added on...\"",
+      "source_feature": "63.076 Die Bank Workflow.feature",
+      "entities": [
+        "Die Bank Workflow '{Prefix}DescCharLim{Suffix} (1)*' added on...",
+        "success"
+      ],
+      "module": "die"
+    }
+  },
+  {
+    "id": "a8f3916c29a5",
+    "text": "Then I should see \"success\" message containing \"Die Bank Workflow '{Prefix}NotesCharLim{Suffix} (1)*' added on...\"",
+    "metadata": {
+      "keyword": "then",
+      "step_text": "I should see \"success\" message containing \"Die Bank Workflow '{Prefix}NotesCharLim{Suffix} (1)*' added on...\"",
+      "source_feature": "63.076 Die Bank Workflow.feature",
+      "entities": [
+        "success",
+        "Die Bank Workflow '{Prefix}NotesCharLim{Suffix} (1)*' added on..."
+      ],
+      "module": "die"
+    }
+  },
+  {
+    "id": "ef272728b847",
+    "text": "Then I should see \"success\" message containing \"Die Bank Workflow '{Prefix}DBW001{Suffix} (1)*' added on...\"",
+    "metadata": {
+      "keyword": "then",
+      "step_text": "I should see \"success\" message containing \"Die Bank Workflow '{Prefix}DBW001{Suffix} (1)*' added on...\"",
+      "source_feature": "63.076 Die Bank Workflow.feature",
+      "entities": [
+        "success",
+        "Die Bank Workflow '{Prefix}DBW001{Suffix} (1)*' added on..."
+      ],
+      "module": "die"
+    }
+  },
+  {
+    "id": "c7d7135c3519",
+    "text": "Then I should see \"warning\" message containing \"- Required field Die Bank Workflow is not entered\"",
+    "metadata": {
+      "keyword": "then",
+      "step_text": "I should see \"warning\" message containing \"- Required field Die Bank Workflow is not entered\"",
+      "source_feature": "63.076 Die Bank Workflow.feature",
+      "entities": [
+        "warning",
+        "- Required field Die Bank Workflow is not entered"
+      ],
+      "module": "die"
+    }
+  },
+  {
+    "id": "b1a6f8406bbb",
+    "text": "Then I should see \"error\" message containing \"InventoryWorkflowMaint_E0002: There must be at least 1 Inventory step in a Inventory workflow\"",
+    "metadata": {
+      "keyword": "then",
+      "step_text": "I should see \"error\" message containing \"InventoryWorkflowMaint_E0002: There must be at least 1 Inventory step in a Inventory workflow\"",
+      "source_feature": "63.076 Die Bank Workflow.feature",
+      "entities": [
+        "error",
+        "InventoryWorkflowMaint_E0002: There must be at least 1 Inventory step in a Inventory workflow",
+        "inventory"
+      ],
+      "module": "die"
+    }
+  },
+  {
+    "id": "7fb52b43c4dd",
+    "text": "And I lock \"Die Bank Workflow\" \"{Prefix}DescCharLim{Suffix}:1\"",
+    "metadata": {
+      "keyword": "and",
+      "step_text": "I lock \"Die Bank Workflow\" \"{Prefix}DescCharLim{Suffix}:1\"",
+      "source_feature": "63.076 Die Bank Workflow.feature",
+      "entities": [
+        "Die Bank Workflow",
+        "{Prefix}DescCharLim{Suffix}:1"
+      ],
+      "module": "die"
+    }
+  },
+  {
+    "id": "b12d1dd75860",
+    "text": "Then I should see \"success\" message containing \"Die Bank Workflow '{Prefix}DescCharLim{Suffix} (1)*' updated on...\"",
+    "metadata": {
+      "keyword": "then",
+      "step_text": "I should see \"success\" message containing \"Die Bank Workflow '{Prefix}DescCharLim{Suffix} (1)*' updated on...\"",
+      "source_feature": "63.076 Die Bank Workflow.feature",
+      "entities": [
+        "Die Bank Workflow '{Prefix}DescCharLim{Suffix} (1)*' updated on...",
+        "success"
+      ],
+      "module": "die"
+    }
+  },
+  {
+    "id": "6e7654360f20",
+    "text": "And I unlock \"Die Bank Workflow\" \"{Prefix}DescCharLim{Suffix}:1\"",
+    "metadata": {
+      "keyword": "and",
+      "step_text": "I unlock \"Die Bank Workflow\" \"{Prefix}DescCharLim{Suffix}:1\"",
+      "source_feature": "63.076 Die Bank Workflow.feature",
+      "entities": [
+        "Die Bank Workflow",
+        "{Prefix}DescCharLim{Suffix}:1"
+      ],
+      "module": "die"
+    }
+  },
+  {
+    "id": "dde7e25f63bb",
+    "text": "Then I should see \"success\" message containing \"Die Bank Workflow '{Prefix}DescCharLimA{Suffix} (1)*' updated on...\"",
+    "metadata": {
+      "keyword": "then",
+      "step_text": "I should see \"success\" message containing \"Die Bank Workflow '{Prefix}DescCharLimA{Suffix} (1)*' updated on...\"",
+      "source_feature": "63.076 Die Bank Workflow.feature",
+      "entities": [
+        "Die Bank Workflow '{Prefix}DescCharLimA{Suffix} (1)*' updated on...",
+        "success"
+      ],
+      "module": "die"
+    }
+  },
+  {
+    "id": "858a523110f2",
+    "text": "Then I should see \"success\" message containing \"Die Bank Workflow '{Prefix}$$$$$$$$$$${Suffix} ($$$$$)*' added on...\"",
+    "metadata": {
+      "keyword": "then",
+      "step_text": "I should see \"success\" message containing \"Die Bank Workflow '{Prefix}$$$$$$$$$$${Suffix} ($$$$$)*' added on...\"",
+      "source_feature": "63.076 Die Bank Workflow.feature",
+      "entities": [
+        "Die Bank Workflow '{Prefix}$$$$$$$$$$${Suffix} ($$$$$)*' added on...",
+        "success"
+      ],
+      "module": "die"
+    }
+  },
+  {
+    "id": "733228cac7d1",
+    "text": "Then I should see \"success\" message containing \"New Die Bank Workflow revision '{Prefix}DBW001{Suffix} (2)' added on...\"",
+    "metadata": {
+      "keyword": "then",
+      "step_text": "I should see \"success\" message containing \"New Die Bank Workflow revision '{Prefix}DBW001{Suffix} (2)' added on...\"",
+      "source_feature": "63.076 Die Bank Workflow.feature",
+      "entities": [
+        "New Die Bank Workflow revision '{Prefix}DBW001{Suffix} (2)' added on...",
+        "revision",
+        "success"
+      ],
+      "module": "die"
+    }
+  },
+  {
+    "id": "ac4600419abd",
+    "text": "And I drag instance \"DBINV01\" \"1\" inches right on \"Workflow Diagram\"",
+    "metadata": {
+      "keyword": "and",
+      "step_text": "I drag instance \"DBINV01\" \"1\" inches right on \"Workflow Diagram\"",
+      "source_feature": "63.076 Die Bank Workflow.feature",
+      "entities": [
+        "DBINV01",
+        "Workflow Diagram",
+        "1"
+      ],
+      "module": "die"
+    }
+  },
+  {
+    "id": "355642e7b6f9",
+    "text": "And I drag instance \"DBINT01:1\" from Specs on diagram \"Workflow Diagram\"",
+    "metadata": {
+      "keyword": "and",
+      "step_text": "I drag instance \"DBINT01:1\" from Specs on diagram \"Workflow Diagram\"",
+      "source_feature": "63.076 Die Bank Workflow.feature",
+      "entities": [
+        "Workflow Diagram",
+        "DBINT01:1"
+      ],
+      "module": "die"
+    }
+  },
+  {
+    "id": "937614303f2a",
+    "text": "And I drag instance \"DBINT01\" \"2\" inches right on \"Workflow Diagram\"",
+    "metadata": {
+      "keyword": "and",
+      "step_text": "I drag instance \"DBINT01\" \"2\" inches right on \"Workflow Diagram\"",
+      "source_feature": "63.076 Die Bank Workflow.feature",
+      "entities": [
+        "DBINT01",
+        "Workflow Diagram",
+        "2"
+      ],
+      "module": "die"
+    }
+  },
+  {
+    "id": "e51c5322fbc8",
+    "text": "And I drag instance \"TSINV01:1\" from Specs on diagram \"Workflow Diagram\"",
+    "metadata": {
+      "keyword": "and",
+      "step_text": "I drag instance \"TSINV01:1\" from Specs on diagram \"Workflow Diagram\"",
+      "source_feature": "63.076 Die Bank Workflow.feature",
+      "entities": [
+        "Workflow Diagram",
+        "TSINV01:1"
+      ],
+      "module": "die"
+    }
+  },
+  {
+    "id": "837b63f4b33d",
+    "text": "And I drag instance \"TSINV01\" \"3\" inches right on \"Workflow Diagram\"",
+    "metadata": {
+      "keyword": "and",
+      "step_text": "I drag instance \"TSINV01\" \"3\" inches right on \"Workflow Diagram\"",
+      "source_feature": "63.076 Die Bank Workflow.feature",
+      "entities": [
+        "TSINV01",
+        "Workflow Diagram",
+        "3"
+      ],
+      "module": "die"
+    }
+  },
+  {
+    "id": "60626bee55af",
+    "text": "And I drag path from instance \"DBINV01\" to instance \"DBINT01\" on diagram \"Workflow Diagram\"",
+    "metadata": {
+      "keyword": "and",
+      "step_text": "I drag path from instance \"DBINV01\" to instance \"DBINT01\" on diagram \"Workflow Diagram\"",
+      "source_feature": "63.076 Die Bank Workflow.feature",
+      "entities": [
+        "DBINV01",
+        "DBINT01",
+        "Workflow Diagram"
+      ],
+      "module": "die"
+    }
+  },
+  {
+    "id": "604117584601",
+    "text": "And I drag path from instance \"DBINT01\" to instance \"TSINV01\" on diagram \"Workflow Diagram\"",
+    "metadata": {
+      "keyword": "and",
+      "step_text": "I drag path from instance \"DBINT01\" to instance \"TSINV01\" on diagram \"Workflow Diagram\"",
+      "source_feature": "63.076 Die Bank Workflow.feature",
+      "entities": [
+        "TSINV01",
+        "DBINT01",
+        "Workflow Diagram"
+      ],
+      "module": "die"
+    }
+  },
+  {
+    "id": "59add7b0da9e",
+    "text": "And I drag rework path from instance \"TSINV01\" to instance \"DBINV01\" on diagram \"Workflow Diagram\"",
+    "metadata": {
+      "keyword": "and",
+      "step_text": "I drag rework path from instance \"TSINV01\" to instance \"DBINV01\" on diagram \"Workflow Diagram\"",
+      "source_feature": "63.076 Die Bank Workflow.feature",
+      "entities": [
+        "TSINV01",
+        "DBINV01",
+        "Workflow Diagram"
+      ],
+      "module": "die"
+    }
+  },
+  {
+    "id": "a40869f56780",
+    "text": "And I drag instance \"DBWF001\" from Workflows on diagram \"Workflow Diagram\"",
+    "metadata": {
+      "keyword": "and",
+      "step_text": "I drag instance \"DBWF001\" from Workflows on diagram \"Workflow Diagram\"",
+      "source_feature": "63.076 Die Bank Workflow.feature",
+      "entities": [
+        "Workflow Diagram",
+        "DBWF001"
+      ],
+      "module": "die"
+    }
+  },
+  {
+    "id": "43117513e9e2",
+    "text": "And I drag path from instance \"TSINV01\" to instance \"DBWF001\" on diagram \"Workflow Diagram\"",
+    "metadata": {
+      "keyword": "and",
+      "step_text": "I drag path from instance \"TSINV01\" to instance \"DBWF001\" on diagram \"Workflow Diagram\"",
+      "source_feature": "63.076 Die Bank Workflow.feature",
+      "entities": [
+        "TSINV01",
+        "Workflow Diagram",
+        "DBWF001"
+      ],
+      "module": "die"
+    }
+  },
+  {
+    "id": "b86e4310d773",
+    "text": "Then I should see \"success\" message containing \"New Die Bank Workflow revision '{Prefix}DBW001{Suffix} (3)' added on...\"",
+    "metadata": {
+      "keyword": "then",
+      "step_text": "I should see \"success\" message containing \"New Die Bank Workflow revision '{Prefix}DBW001{Suffix} (3)' added on...\"",
+      "source_feature": "63.076 Die Bank Workflow.feature",
+      "entities": [
+        "revision",
+        "New Die Bank Workflow revision '{Prefix}DBW001{Suffix} (3)' added on...",
+        "success"
+      ],
+      "module": "die"
+    }
+  },
+  {
+    "id": "2012ef34e64c",
+    "text": "And I drag instance \"DBINT03:1\" from Specs on diagram \"Workflow Diagram\"",
+    "metadata": {
+      "keyword": "and",
+      "step_text": "I drag instance \"DBINT03:1\" from Specs on diagram \"Workflow Diagram\"",
+      "source_feature": "63.076 Die Bank Workflow.feature",
+      "entities": [
+        "DBINT03:1",
+        "Workflow Diagram"
+      ],
+      "module": "die"
+    }
+  },
+  {
+    "id": "01a8a499723e",
+    "text": "And I drag instance \"DBINT03\" \"4\" inches right on \"Workflow Diagram\"",
+    "metadata": {
+      "keyword": "and",
+      "step_text": "I drag instance \"DBINT03\" \"4\" inches right on \"Workflow Diagram\"",
+      "source_feature": "63.076 Die Bank Workflow.feature",
+      "entities": [
+        "4",
+        "Workflow Diagram",
+        "DBINT03"
+      ],
+      "module": "die"
+    }
+  },
+  {
+    "id": "a45ecad69437",
+    "text": "And I drag alternate path from instance \"DBINV01\" to instance \"DBINT03\" on diagram \"Workflow Diagram\"",
+    "metadata": {
+      "keyword": "and",
+      "step_text": "I drag alternate path from instance \"DBINV01\" to instance \"DBINT03\" on diagram \"Workflow Diagram\"",
+      "source_feature": "63.076 Die Bank Workflow.feature",
+      "entities": [
+        "DBINV01",
+        "Workflow Diagram",
+        "DBINT03"
+      ],
+      "module": "die"
+    }
+  },
+  {
+    "id": "8a59a56cf966",
+    "text": "And I delete path from instance \"TSINV01\" to instance \"DBWF001\" on diagram \"Workflow Diagram\"",
+    "metadata": {
+      "keyword": "and",
+      "step_text": "I delete path from instance \"TSINV01\" to instance \"DBWF001\" on diagram \"Workflow Diagram\"",
+      "source_feature": "63.076 Die Bank Workflow.feature",
+      "entities": [
+        "TSINV01",
+        "Workflow Diagram",
+        "DBWF001"
+      ],
+      "module": "die"
+    }
+  },
+  {
+    "id": "3f2cdf521c33",
+    "text": "And I drag alternate path from instance \"TSINV01\" to instance \"DBINT01\" on diagram \"Workflow Diagram\"",
+    "metadata": {
+      "keyword": "and",
+      "step_text": "I drag alternate path from instance \"TSINV01\" to instance \"DBINT01\" on diagram \"Workflow Diagram\"",
+      "source_feature": "63.076 Die Bank Workflow.feature",
+      "entities": [
+        "TSINV01",
+        "DBINT01",
+        "Workflow Diagram"
+      ],
+      "module": "die"
+    }
+  },
+  {
+    "id": "210d59b3083f",
+    "text": "And I drag rework path from instance \"DBINT01\" to instance \"DBINV01\" on diagram \"Workflow Diagram\"",
+    "metadata": {
+      "keyword": "and",
+      "step_text": "I drag rework path from instance \"DBINT01\" to instance \"DBINV01\" on diagram \"Workflow Diagram\"",
+      "source_feature": "63.076 Die Bank Workflow.feature",
+      "entities": [
+        "DBINV01",
+        "DBINT01",
+        "Workflow Diagram"
+      ],
+      "module": "die"
+    }
+  },
+  {
+    "id": "f88498ee1606",
+    "text": "Then I should see \"success\" message containing \"Die Bank Workflow '{Prefix}DBW001{Suffix} (3)' updated on...\"",
+    "metadata": {
+      "keyword": "then",
+      "step_text": "I should see \"success\" message containing \"Die Bank Workflow '{Prefix}DBW001{Suffix} (3)' updated on...\"",
+      "source_feature": "63.076 Die Bank Workflow.feature",
+      "entities": [
+        "Die Bank Workflow '{Prefix}DBW001{Suffix} (3)' updated on...",
+        "success"
+      ],
+      "module": "die"
+    }
+  },
+  {
+    "id": "c5ebf15c16a1",
+    "text": "And I modify path from instance \"DBINV01\" to instance \"DBINT01\" on diagram \"Workflow Diagram\"",
+    "metadata": {
+      "keyword": "and",
+      "step_text": "I modify path from instance \"DBINV01\" to instance \"DBINT01\" on diagram \"Workflow Diagram\"",
+      "source_feature": "63.076 Die Bank Workflow.feature",
+      "entities": [
+        "DBINV01",
+        "DBINT01",
+        "Workflow Diagram"
+      ],
+      "module": "die"
+    }
+  },
+  {
+    "id": "a8093ce13287",
+    "text": "And I modify alternate path from instance \"TSINV01\" to instance \"DBINT01\" on diagram \"Workflow Diagram\"",
+    "metadata": {
+      "keyword": "and",
+      "step_text": "I modify alternate path from instance \"TSINV01\" to instance \"DBINT01\" on diagram \"Workflow Diagram\"",
+      "source_feature": "63.076 Die Bank Workflow.feature",
+      "entities": [
+        "TSINV01",
+        "DBINT01",
+        "Workflow Diagram"
+      ],
+      "module": "die"
+    }
+  },
+  {
+    "id": "61e870491351",
+    "text": "And I modify rework path from instance \"TSINV01\" to instance \"DBINV01\" on diagram \"Workflow Diagram\"",
+    "metadata": {
+      "keyword": "and",
+      "step_text": "I modify rework path from instance \"TSINV01\" to instance \"DBINV01\" on diagram \"Workflow Diagram\"",
+      "source_feature": "63.076 Die Bank Workflow.feature",
+      "entities": [
+        "TSINV01",
+        "DBINV01",
+        "Workflow Diagram"
+      ],
+      "module": "die"
+    }
+  },
+  {
+    "id": "6a2a95df19b9",
+    "text": "And I modify rework path from instance \"DBINV01\" to instance \"TSINV01\" on diagram \"Workflow Diagram\"",
+    "metadata": {
+      "keyword": "and",
+      "step_text": "I modify rework path from instance \"DBINV01\" to instance \"TSINV01\" on diagram \"Workflow Diagram\"",
+      "source_feature": "63.076 Die Bank Workflow.feature",
+      "entities": [
+        "DBINV01",
+        "Workflow Diagram",
+        "TSINV01"
+      ],
+      "module": "die"
+    }
+  },
+  {
+    "id": "956f8a7f5af7",
+    "text": "And I modify instance \"DBINT01\" on diagram \"Workflow Diagram\"",
+    "metadata": {
+      "keyword": "and",
+      "step_text": "I modify instance \"DBINT01\" on diagram \"Workflow Diagram\"",
+      "source_feature": "63.076 Die Bank Workflow.feature",
+      "entities": [
+        "DBINT01",
+        "Workflow Diagram"
+      ],
+      "module": "die"
+    }
+  },
+  {
+    "id": "4f98703b272a",
+    "text": "And I modify instance \"DBINV01\" on diagram \"Workflow Diagram\"",
+    "metadata": {
+      "keyword": "and",
+      "step_text": "I modify instance \"DBINV01\" on diagram \"Workflow Diagram\"",
+      "source_feature": "63.076 Die Bank Workflow.feature",
+      "entities": [
+        "DBINV01",
+        "Workflow Diagram"
+      ],
+      "module": "die"
+    }
+  },
+  {
+    "id": "ca3f5ce9b22d",
+    "text": "And I modify instance \"DBINT01 A\" on diagram \"Workflow Diagram\"",
+    "metadata": {
+      "keyword": "and",
+      "step_text": "I modify instance \"DBINT01 A\" on diagram \"Workflow Diagram\"",
+      "source_feature": "63.076 Die Bank Workflow.feature",
+      "entities": [
+        "DBINT01 A",
+        "Workflow Diagram"
+      ],
+      "module": "die"
+    }
+  },
+  {
+    "id": "7feb22f42ed0",
+    "text": "And I drag rework path from instance \"DBWF001\" to instance \"TSINV01\" on diagram \"Workflow Diagram\"",
+    "metadata": {
+      "keyword": "and",
+      "step_text": "I drag rework path from instance \"DBWF001\" to instance \"TSINV01\" on diagram \"Workflow Diagram\"",
+      "source_feature": "63.076 Die Bank Workflow.feature",
+      "entities": [
+        "TSINV01",
+        "Workflow Diagram",
+        "DBWF001"
+      ],
+      "module": "die"
+    }
+  },
+  {
+    "id": "77caed55f20d",
+    "text": "And I drag path from instance \"DBWF001\" to instance \"DBINT03\" on diagram \"Workflow Diagram\"",
+    "metadata": {
+      "keyword": "and",
+      "step_text": "I drag path from instance \"DBWF001\" to instance \"DBINT03\" on diagram \"Workflow Diagram\"",
+      "source_feature": "63.076 Die Bank Workflow.feature",
+      "entities": [
+        "Workflow Diagram",
+        "DBWF001",
+        "DBINT03"
+      ],
+      "module": "die"
+    }
+  },
+  {
+    "id": "86554136b6ff",
+    "text": "And I modify instance \"DBWF001\" on diagram \"Workflow Diagram\"",
+    "metadata": {
+      "keyword": "and",
+      "step_text": "I modify instance \"DBWF001\" on diagram \"Workflow Diagram\"",
+      "source_feature": "63.076 Die Bank Workflow.feature",
+      "entities": [
+        "Workflow Diagram",
+        "DBWF001"
+      ],
+      "module": "die"
+    }
+  },
+  {
+    "id": "c0d64bca1760",
+    "text": "And I modify instance \"DBWF001A\" on diagram \"Workflow Diagram\"",
+    "metadata": {
+      "keyword": "and",
+      "step_text": "I modify instance \"DBWF001A\" on diagram \"Workflow Diagram\"",
+      "source_feature": "63.076 Die Bank Workflow.feature",
+      "entities": [
+        "Workflow Diagram",
+        "DBWF001A"
+      ],
+      "module": "die"
+    }
+  },
+  {
+    "id": "492e2dd22329",
+    "text": "Then I should see \"error\" message containing \"Die Bank Workflow '{Prefix}DBW001{Suffix}' revision '3' already exists.\"",
+    "metadata": {
+      "keyword": "then",
+      "step_text": "I should see \"error\" message containing \"Die Bank Workflow '{Prefix}DBW001{Suffix}' revision '3' already exists.\"",
+      "source_feature": "63.076 Die Bank Workflow.feature",
+      "entities": [
+        "error",
+        "revision",
+        "Die Bank Workflow '{Prefix}DBW001{Suffix}' revision '3' already exists."
+      ],
+      "module": "die"
+    }
+  },
+  {
+    "id": "600339de4b73",
+    "text": "Then I should see \"success\" message containing \"New Die Bank Workflow revision '{Prefix}DBW001{Suffix} (4)' added on...\"",
+    "metadata": {
+      "keyword": "then",
+      "step_text": "I should see \"success\" message containing \"New Die Bank Workflow revision '{Prefix}DBW001{Suffix} (4)' added on...\"",
+      "source_feature": "63.076 Die Bank Workflow.feature",
+      "entities": [
+        "revision",
+        "New Die Bank Workflow revision '{Prefix}DBW001{Suffix} (4)' added on...",
+        "success"
+      ],
+      "module": "die"
+    }
+  },
+  {
+    "id": "08a81aac05bf",
+    "text": "Then I should see \"success\" message containing \"Die Bank Workflow '{Prefix}DBW003{Suffix} (1)*' added on...\"",
+    "metadata": {
+      "keyword": "then",
+      "step_text": "I should see \"success\" message containing \"Die Bank Workflow '{Prefix}DBW003{Suffix} (1)*' added on...\"",
+      "source_feature": "63.076 Die Bank Workflow.feature",
+      "entities": [
+        "Die Bank Workflow '{Prefix}DBW003{Suffix} (1)*' added on...",
+        "success"
+      ],
+      "module": "die"
+    }
+  },
+  {
+    "id": "b897f1bc47b6",
+    "text": "And I select path from instance \"DBINV01\" to instance \"DBINT01 A\" on diagram \"Workflow Diagram\"",
+    "metadata": {
+      "keyword": "and",
+      "step_text": "I select path from instance \"DBINV01\" to instance \"DBINT01 A\" on diagram \"Workflow Diagram\"",
+      "source_feature": "63.076 Die Bank Workflow.feature",
+      "entities": [
+        "DBINV01",
+        "DBINT01 A",
+        "Workflow Diagram"
+      ],
+      "module": "die"
+    }
+  },
+  {
+    "id": "5ba90ef54a81",
+    "text": "Then I should see \"error\" message containing \"Default Path is not set on the Workflow Step DBINV01\"",
+    "metadata": {
+      "keyword": "then",
+      "step_text": "I should see \"error\" message containing \"Default Path is not set on the Workflow Step DBINV01\"",
+      "source_feature": "63.076 Die Bank Workflow.feature",
+      "entities": [
+        "error",
+        "Default Path is not set on the Workflow Step DBINV01"
+      ],
+      "module": "die"
+    }
+  },
+  {
+    "id": "5f2c7333b60f",
+    "text": "And I delete instance \"TSINV01\" on diagram \"Workflow Diagram\"",
+    "metadata": {
+      "keyword": "and",
+      "step_text": "I delete instance \"TSINV01\" on diagram \"Workflow Diagram\"",
+      "source_feature": "63.076 Die Bank Workflow.feature",
+      "entities": [
+        "TSINV01",
+        "Workflow Diagram"
+      ],
+      "module": "die"
+    }
+  },
+  {
+    "id": "a69f69a06aff",
+    "text": "Then I should see \"error\" message containing \"The Move Path 'TSINV01' cannot be deleted since it is in use by a PathSelector\"",
+    "metadata": {
+      "keyword": "then",
+      "step_text": "I should see \"error\" message containing \"The Move Path 'TSINV01' cannot be deleted since it is in use by a PathSelector\"",
+      "source_feature": "63.076 Die Bank Workflow.feature",
+      "entities": [
+        "error",
+        "The Move Path 'TSINV01' cannot be deleted since it is in use by a PathSelector"
+      ],
+      "module": "die"
+    }
+  },
+  {
+    "id": "bf0cb7240f2c",
+    "text": "And I modify path from instance \"DBINV01\" to instance \"DBINT01 A\" on diagram \"Workflow Diagram\"",
+    "metadata": {
+      "keyword": "and",
+      "step_text": "I modify path from instance \"DBINV01\" to instance \"DBINT01 A\" on diagram \"Workflow Diagram\"",
+      "source_feature": "63.076 Die Bank Workflow.feature",
+      "entities": [
+        "DBINV01",
+        "DBINT01 A",
+        "Workflow Diagram"
+      ],
+      "module": "die"
+    }
+  },
+  {
+    "id": "a21c4079abbe",
+    "text": "And I populate page \"Die Bank Workflow\" with",
+    "metadata": {
+      "keyword": "and",
+      "step_text": "I populate page \"Die Bank Workflow\" with",
+      "source_feature": "63.076 Die Bank Workflow.feature",
+      "entities": [
+        "Die Bank Workflow"
+      ],
+      "module": "die"
+    }
+  },
+  {
+    "id": "a83af3451a87",
+    "text": "Then I should see \"error\" message containing \"Die Bank Workflow '{Prefix}DBW001{Suffix}' already exists.\"",
+    "metadata": {
+      "keyword": "then",
+      "step_text": "I should see \"error\" message containing \"Die Bank Workflow '{Prefix}DBW001{Suffix}' already exists.\"",
+      "source_feature": "63.076 Die Bank Workflow.feature",
+      "entities": [
+        "error",
+        "Die Bank Workflow '{Prefix}DBW001{Suffix}' already exists."
+      ],
+      "module": "die"
+    }
+  },
+  {
+    "id": "6c55a469509c",
+    "text": "Then I should see \"success\" message containing \"Die Bank Workflow '{Prefix}DBW001{Suffix} (2)*' updated on...\"",
+    "metadata": {
+      "keyword": "then",
+      "step_text": "I should see \"success\" message containing \"Die Bank Workflow '{Prefix}DBW001{Suffix} (2)*' updated on...\"",
+      "source_feature": "63.076 Die Bank Workflow.feature",
+      "entities": [
+        "Die Bank Workflow '{Prefix}DBW001{Suffix} (2)*' updated on...",
+        "success"
+      ],
+      "module": "die"
+    }
+  },
+  {
+    "id": "f6e869eeefea",
+    "text": "Then I should see \"success\" message containing \"Die Bank Workflow '{Prefix}DBW001{Suffix} (3)' deleted on...\"",
+    "metadata": {
+      "keyword": "then",
+      "step_text": "I should see \"success\" message containing \"Die Bank Workflow '{Prefix}DBW001{Suffix} (3)' deleted on...\"",
+      "source_feature": "63.076 Die Bank Workflow.feature",
+      "entities": [
+        "success",
+        "Die Bank Workflow '{Prefix}DBW001{Suffix} (3)' deleted on..."
+      ],
+      "module": "die"
+    }
+  },
+  {
+    "id": "67c2cbb7ed58",
+    "text": "Then I should see section \"Details\" with",
+    "metadata": {
+      "keyword": "then",
+      "step_text": "I should see section \"Details\" with",
+      "source_feature": "63.076 Die Bank Workflow.feature",
+      "entities": [
+        "Details"
+      ],
+      "module": "die"
+    }
+  },
+  {
+    "id": "dc27198421f1",
+    "text": "Then I should see \"success\" message containing \"All revisions for Die Bank Workflow '{Prefix}DBW003{Suffix}' deleted on...\"",
+    "metadata": {
+      "keyword": "then",
+      "step_text": "I should see \"success\" message containing \"All revisions for Die Bank Workflow '{Prefix}DBW003{Suffix}' deleted on...\"",
+      "source_feature": "63.076 Die Bank Workflow.feature",
+      "entities": [
+        "All revisions for Die Bank Workflow '{Prefix}DBW003{Suffix}' deleted on...",
+        "success",
+        "revision"
+      ],
+      "module": "die"
+    }
+  },
+  {
+    "id": "687a0742c037",
+    "text": "And I modify instance \"DBINT03\" on diagram \"Workflow Diagram\"",
+    "metadata": {
+      "keyword": "and",
+      "step_text": "I modify instance \"DBINT03\" on diagram \"Workflow Diagram\"",
+      "source_feature": "63.076 Die Bank Workflow.feature",
+      "entities": [
+        "Workflow Diagram",
+        "DBINT03"
+      ],
+      "module": "die"
+    }
+  },
+  {
+    "id": "6e2a1db5216b",
+    "text": "And I modify alternate path from instance \"DBINV01\" to instance \"DBINT03\" on diagram \"Workflow Diagram\"",
+    "metadata": {
+      "keyword": "and",
+      "step_text": "I modify alternate path from instance \"DBINV01\" to instance \"DBINT03\" on diagram \"Workflow Diagram\"",
+      "source_feature": "63.076 Die Bank Workflow.feature",
+      "entities": [
+        "DBINV01",
+        "Workflow Diagram",
+        "DBINT03"
+      ],
+      "module": "die"
+    }
+  },
+  {
+    "id": "1619993f4827",
+    "text": "Then I should see \"success\" message containing \"Die Bank Workflow '{Prefix}DBW001{Suffix} (4)' updated on...\"",
+    "metadata": {
+      "keyword": "then",
+      "step_text": "I should see \"success\" message containing \"Die Bank Workflow '{Prefix}DBW001{Suffix} (4)' updated on...\"",
+      "source_feature": "63.076 Die Bank Workflow.feature",
+      "entities": [
+        "Die Bank Workflow '{Prefix}DBW001{Suffix} (4)' updated on...",
+        "success"
+      ],
+      "module": "die"
+    }
+  },
+  {
+    "id": "3e8699a5c9cc",
+    "text": "And I should see path from instance \"DBINV01\" to instance \"DBINT03\" on diagram \"Workflow Diagram\"",
+    "metadata": {
+      "keyword": "and",
+      "step_text": "I should see path from instance \"DBINV01\" to instance \"DBINT03\" on diagram \"Workflow Diagram\"",
+      "source_feature": "63.076 Die Bank Workflow.feature",
+      "entities": [
+        "DBINV01",
+        "Workflow Diagram",
+        "DBINT03"
+      ],
+      "module": "die"
+    }
+  },
+  {
+    "id": "4559e5d25053",
+    "text": "And I should see alternate path from instance \"DBINV01\" to instance \"DBINT01 A\" on diagram \"Workflow Diagram\"",
+    "metadata": {
+      "keyword": "and",
+      "step_text": "I should see alternate path from instance \"DBINV01\" to instance \"DBINT01 A\" on diagram \"Workflow Diagram\"",
+      "source_feature": "63.076 Die Bank Workflow.feature",
+      "entities": [
+        "DBINV01",
+        "DBINT01 A",
+        "Workflow Diagram"
+      ],
+      "module": "die"
+    }
+  },
+  {
+    "id": "df1f3cf9dba6",
+    "text": "And I modify instance \"TSINV01\" on diagram \"Workflow Diagram\"",
+    "metadata": {
+      "keyword": "and",
+      "step_text": "I modify instance \"TSINV01\" on diagram \"Workflow Diagram\"",
+      "source_feature": "63.076 Die Bank Workflow.feature",
+      "entities": [
+        "TSINV01",
+        "Workflow Diagram"
+      ],
+      "module": "die"
+    }
+  },
+  {
+    "id": "3ca0157ff429",
+    "text": "And I should see row \"3\" in grid \"Modeling Audit Trail Grid\" on popup \"Modeling Audit Trail\" with",
+    "metadata": {
+      "keyword": "and",
+      "step_text": "I should see row \"3\" in grid \"Modeling Audit Trail Grid\" on popup \"Modeling Audit Trail\" with",
+      "source_feature": "63.076 Die Bank Workflow.feature",
+      "entities": [
+        "Modeling Audit Trail Grid",
+        "Modeling Audit Trail",
+        "3"
+      ],
+      "module": "die"
+    }
+  },
+  {
+    "id": "80cf94c99fae",
+    "text": "And I select \"ERP Route\" in tree menu \"All Maint\"",
+    "metadata": {
+      "keyword": "and",
+      "step_text": "I select \"ERP Route\" in tree menu \"All Maint\"",
+      "source_feature": "63.114 Final Test Workflow.feature",
+      "entities": [
+        "ERP Route",
+        "All Maint"
+      ],
+      "module": "final"
+    }
+  },
+  {
+    "id": "805d2397b0b2",
+    "text": "Then I should see \"success\" message",
+    "metadata": {
+      "keyword": "then",
+      "step_text": "I should see \"success\" message",
+      "source_feature": "63.114 Final Test Workflow.feature",
+      "entities": [
+        "success"
+      ],
+      "module": "final"
+    }
+  },
+  {
+    "id": "c73582f992f5",
+    "text": "And I select \"Final Test Workflow\" in tree menu \"All Maint\"",
+    "metadata": {
+      "keyword": "and",
+      "step_text": "I select \"Final Test Workflow\" in tree menu \"All Maint\"",
+      "source_feature": "63.114 Final Test Workflow.feature",
+      "entities": [
+        "Final Test Workflow",
+        "All Maint"
+      ],
+      "module": "final"
+    }
+  },
+  {
+    "id": "760d498732e6",
+    "text": "Then I should see page \"Final Test Workflow\" with",
+    "metadata": {
+      "keyword": "then",
+      "step_text": "I should see page \"Final Test Workflow\" with",
+      "source_feature": "63.114 Final Test Workflow.feature",
+      "entities": [
+        "Final Test Workflow"
+      ],
+      "module": "final"
+    }
+  },
+  {
+    "id": "b1b635b726fa",
+    "text": "And I should see every section collapsed",
+    "metadata": {
+      "keyword": "and",
+      "step_text": "I should see every section collapsed",
+      "source_feature": "63.114 Final Test Workflow.feature",
+      "entities": [],
+      "module": "final"
+    }
+  },
+  {
+    "id": "73d7797a26e7",
+    "text": "And I close modeling page \"Final Test Workflow\"",
+    "metadata": {
+      "keyword": "and",
+      "step_text": "I close modeling page \"Final Test Workflow\"",
+      "source_feature": "63.114 Final Test Workflow.feature",
+      "entities": [
+        "Final Test Workflow"
+      ],
+      "module": "final"
+    }
+  },
+  {
+    "id": "e3efa2dd3096",
+    "text": "Then I should see \"success\" message containing \"Final Test Workflow '{Prefix}DescCharLim{Suffix} (1)*' added on...\"",
+    "metadata": {
+      "keyword": "then",
+      "step_text": "I should see \"success\" message containing \"Final Test Workflow '{Prefix}DescCharLim{Suffix} (1)*' added on...\"",
+      "source_feature": "63.114 Final Test Workflow.feature",
+      "entities": [
+        "Final Test Workflow '{Prefix}DescCharLim{Suffix} (1)*' added on...",
+        "success"
+      ],
+      "module": "final"
+    }
+  },
+  {
+    "id": "c0b8937bd737",
+    "text": "Then I should see \"success\" message containing \"Final Test Workflow '{Prefix}NotesCharLim{Suffix} (1)*' added on...\"",
+    "metadata": {
+      "keyword": "then",
+      "step_text": "I should see \"success\" message containing \"Final Test Workflow '{Prefix}NotesCharLim{Suffix} (1)*' added on...\"",
+      "source_feature": "63.114 Final Test Workflow.feature",
+      "entities": [
+        "Final Test Workflow '{Prefix}NotesCharLim{Suffix} (1)*' added on...",
+        "success"
+      ],
+      "module": "final"
+    }
+  },
+  {
+    "id": "c5754d92c567",
+    "text": "Then I should see \"success\" message containing \"Final Test Workflow '{Prefix}FTWF01{Suffix} (1)*' added on...\"",
+    "metadata": {
+      "keyword": "then",
+      "step_text": "I should see \"success\" message containing \"Final Test Workflow '{Prefix}FTWF01{Suffix} (1)*' added on...\"",
+      "source_feature": "63.114 Final Test Workflow.feature",
+      "entities": [
+        "success",
+        "Final Test Workflow '{Prefix}FTWF01{Suffix} (1)*' added on..."
+      ],
+      "module": "final"
+    }
+  },
+  {
+    "id": "1de13c488fca",
+    "text": "Then I should see \"warning\" message containing \"- Required field Final Test Workflow is not entered\"",
+    "metadata": {
+      "keyword": "then",
+      "step_text": "I should see \"warning\" message containing \"- Required field Final Test Workflow is not entered\"",
+      "source_feature": "63.114 Final Test Workflow.feature",
+      "entities": [
+        "- Required field Final Test Workflow is not entered",
+        "warning"
+      ],
+      "module": "final"
+    }
+  },
+  {
+    "id": "336d376d0ed0",
+    "text": "Then I should see \"error\" message containing \"Evaluation error: field 'StepType' cannot be accessed through null object reference at CDO 'FinalTestWorkflowMaint' in expression '(ObjectToChange.FirstStep.StepType = 1) AND (ObjectToChange.FirstStep.Spec.ObjectCategory <> 'SCHEDULED') AND (ObjectToChange.FirstStep.Spec.ObjectCategory <> 'WIP')'\"",
+    "metadata": {
+      "keyword": "then",
+      "step_text": "I should see \"error\" message containing \"Evaluation error: field 'StepType' cannot be accessed through null object reference at CDO 'FinalTestWorkflowMaint' in expression '(ObjectToChange.FirstStep.StepType = 1) AND (ObjectToChange.FirstStep.Spec.ObjectCategory <> 'SCHEDULED') AND (ObjectToChange.FirstStep.Spec.ObjectCategory <> 'WIP')'\"",
+      "source_feature": "63.114 Final Test Workflow.feature",
+      "entities": [
+        "error",
+        "Evaluation error: field 'StepType' cannot be accessed through null object reference at CDO 'FinalTestWorkflowMaint' in expression '(ObjectToChange.FirstStep.StepType = 1) AND (ObjectToChange.FirstStep.Spec.ObjectCategory <> 'SCHEDULED') AND (ObjectToChange.FirstStep.Spec.ObjectCategory <> 'WIP')'"
+      ],
+      "module": "final"
+    }
+  },
+  {
+    "id": "12b857f50d13",
+    "text": "And I lock \"Final Test Workflow\" \"{Prefix}DescCharLim{Suffix}:1\"",
+    "metadata": {
+      "keyword": "and",
+      "step_text": "I lock \"Final Test Workflow\" \"{Prefix}DescCharLim{Suffix}:1\"",
+      "source_feature": "63.114 Final Test Workflow.feature",
+      "entities": [
+        "Final Test Workflow",
+        "{Prefix}DescCharLim{Suffix}:1"
+      ],
+      "module": "final"
+    }
+  },
+  {
+    "id": "ccb8c1dd284e",
+    "text": "Then I should see \"success\" message containing \"Final Test Workflow '{Prefix}DescCharLim{Suffix} (1)*' updated on...\"",
+    "metadata": {
+      "keyword": "then",
+      "step_text": "I should see \"success\" message containing \"Final Test Workflow '{Prefix}DescCharLim{Suffix} (1)*' updated on...\"",
+      "source_feature": "63.114 Final Test Workflow.feature",
+      "entities": [
+        "success",
+        "Final Test Workflow '{Prefix}DescCharLim{Suffix} (1)*' updated on..."
+      ],
+      "module": "final"
+    }
+  },
+  {
+    "id": "cb44d1c89a46",
+    "text": "And I unlock \"Final Test Workflow\" \"{Prefix}DescCharLim{Suffix}:1\"",
+    "metadata": {
+      "keyword": "and",
+      "step_text": "I unlock \"Final Test Workflow\" \"{Prefix}DescCharLim{Suffix}:1\"",
+      "source_feature": "63.114 Final Test Workflow.feature",
+      "entities": [
+        "Final Test Workflow",
+        "{Prefix}DescCharLim{Suffix}:1"
+      ],
+      "module": "final"
+    }
+  },
+  {
+    "id": "045f5e06cfec",
+    "text": "Then I should see \"success\" message containing \"Final Test Workflow '{Prefix} DescCharLimA{Suffix}  (1A)*' updated on...\"",
+    "metadata": {
+      "keyword": "then",
+      "step_text": "I should see \"success\" message containing \"Final Test Workflow '{Prefix} DescCharLimA{Suffix}  (1A)*' updated on...\"",
+      "source_feature": "63.114 Final Test Workflow.feature",
+      "entities": [
+        "success",
+        "Final Test Workflow '{Prefix} DescCharLimA{Suffix}  (1A)*' updated on..."
+      ],
+      "module": "final"
+    }
+  },
+  {
+    "id": "0702ba142283",
+    "text": "Then I should see \"success\" message containing \"Final Test Workflow '{Prefix}$$$$$$$$$$${Suffix} ($$$$$)*' added on...\"",
+    "metadata": {
+      "keyword": "then",
+      "step_text": "I should see \"success\" message containing \"Final Test Workflow '{Prefix}$$$$$$$$$$${Suffix} ($$$$$)*' added on...\"",
+      "source_feature": "63.114 Final Test Workflow.feature",
+      "entities": [
+        "Final Test Workflow '{Prefix}$$$$$$$$$$${Suffix} ($$$$$)*' added on...",
+        "success"
+      ],
+      "module": "final"
+    }
+  },
+  {
+    "id": "25832b9b4dd1",
+    "text": "Then I should not see list \"Instances\" contains",
+    "metadata": {
+      "keyword": "then",
+      "step_text": "I should not see list \"Instances\" contains",
+      "source_feature": "63.114 Final Test Workflow.feature",
+      "entities": [
+        "Instances"
+      ],
+      "module": "final"
+    }
+  },
+  {
+    "id": "0d0e3a83544e",
+    "text": "Then I should see \"success\" message containing \"New Final Test Workflow revision '{Prefix}FTWF01{Suffix} (2)' added on...\"",
+    "metadata": {
+      "keyword": "then",
+      "step_text": "I should see \"success\" message containing \"New Final Test Workflow revision '{Prefix}FTWF01{Suffix} (2)' added on...\"",
+      "source_feature": "63.114 Final Test Workflow.feature",
+      "entities": [
+        "revision",
+        "success",
+        "New Final Test Workflow revision '{Prefix}FTWF01{Suffix} (2)' added on..."
+      ],
+      "module": "final"
+    }
+  },
+  {
+    "id": "60a63aedfe89",
+    "text": "And I drag instance \"{Prefix}FTWF01{Suffix}:1\" from Workflows on diagram \"Workflow Diagram\"",
+    "metadata": {
+      "keyword": "and",
+      "step_text": "I drag instance \"{Prefix}FTWF01{Suffix}:1\" from Workflows on diagram \"Workflow Diagram\"",
+      "source_feature": "63.114 Final Test Workflow.feature",
+      "entities": [
+        "{Prefix}FTWF01{Suffix}:1",
+        "Workflow Diagram"
+      ],
+      "module": "final"
+    }
+  },
+  {
+    "id": "83b7440d41ec",
+    "text": "And I drag path from instance \"INSPECT\" to instance \"{Prefix}FTWF01{Suffix}\" on diagram \"Workflow Diagram\"",
+    "metadata": {
+      "keyword": "and",
+      "step_text": "I drag path from instance \"INSPECT\" to instance \"{Prefix}FTWF01{Suffix}\" on diagram \"Workflow Diagram\"",
+      "source_feature": "63.114 Final Test Workflow.feature",
+      "entities": [
+        "{Prefix}FTWF01{Suffix}",
+        "Workflow Diagram",
+        "INSPECT"
+      ],
+      "module": "final"
+    }
+  },
+  {
+    "id": "37ddf8e8ac83",
+    "text": "Then I should see \"success\" message containing \"New Final Test Workflow revision '{Prefix}FTWF01{Suffix} (3)' added on...\"",
+    "metadata": {
+      "keyword": "then",
+      "step_text": "I should see \"success\" message containing \"New Final Test Workflow revision '{Prefix}FTWF01{Suffix} (3)' added on...\"",
+      "source_feature": "63.114 Final Test Workflow.feature",
+      "entities": [
+        "revision",
+        "success",
+        "New Final Test Workflow revision '{Prefix}FTWF01{Suffix} (3)' added on..."
+      ],
+      "module": "final"
+    }
+  },
+  {
+    "id": "a7c7825bf5ec",
+    "text": "And I delete path from instance \"INSPECT\" to instance \"{Prefix}FTWF01{Suffix}\" on diagram \"Workflow Diagram\"",
+    "metadata": {
+      "keyword": "and",
+      "step_text": "I delete path from instance \"INSPECT\" to instance \"{Prefix}FTWF01{Suffix}\" on diagram \"Workflow Diagram\"",
+      "source_feature": "63.114 Final Test Workflow.feature",
+      "entities": [
+        "{Prefix}FTWF01{Suffix}",
+        "Workflow Diagram",
+        "INSPECT"
+      ],
+      "module": "final"
+    }
+  },
+  {
+    "id": "c08a05579fdd",
+    "text": "Then I should see \"success\" message containing \"Final Test Workflow '{Prefix}FTWF01{Suffix} (3)' updated on...\"",
+    "metadata": {
+      "keyword": "then",
+      "step_text": "I should see \"success\" message containing \"Final Test Workflow '{Prefix}FTWF01{Suffix} (3)' updated on...\"",
+      "source_feature": "63.114 Final Test Workflow.feature",
+      "entities": [
+        "success",
+        "Final Test Workflow '{Prefix}FTWF01{Suffix} (3)' updated on..."
+      ],
+      "module": "final"
+    }
+  },
+  {
+    "id": "8aea1b3b9fc1",
+    "text": "And I modify path from instance \"INSPECT\" to instance \"{Prefix}FTWF01{Suffix}\" on diagram \"Workflow Diagram\"",
+    "metadata": {
+      "keyword": "and",
+      "step_text": "I modify path from instance \"INSPECT\" to instance \"{Prefix}FTWF01{Suffix}\" on diagram \"Workflow Diagram\"",
+      "source_feature": "63.114 Final Test Workflow.feature",
+      "entities": [
+        "{Prefix}FTWF01{Suffix}",
+        "Workflow Diagram",
+        "INSPECT"
+      ],
+      "module": "final"
+    }
+  },
+  {
+    "id": "3c4738d5cd9b",
+    "text": "And I drag rework path from instance \"{Prefix}FTWF01{Suffix}\" to instance \"INSPECT\" on diagram \"Workflow Diagram\"",
+    "metadata": {
+      "keyword": "and",
+      "step_text": "I drag rework path from instance \"{Prefix}FTWF01{Suffix}\" to instance \"INSPECT\" on diagram \"Workflow Diagram\"",
+      "source_feature": "63.114 Final Test Workflow.feature",
+      "entities": [
+        "{Prefix}FTWF01{Suffix}",
+        "Workflow Diagram",
+        "INSPECT"
+      ],
+      "module": "final"
+    }
+  },
+  {
+    "id": "5ae09f731023",
+    "text": "And I drag path from instance \"{Prefix}FTWF01{Suffix}\" to instance \"DIFFUSION\" on diagram \"Workflow Diagram\"",
+    "metadata": {
+      "keyword": "and",
+      "step_text": "I drag path from instance \"{Prefix}FTWF01{Suffix}\" to instance \"DIFFUSION\" on diagram \"Workflow Diagram\"",
+      "source_feature": "63.114 Final Test Workflow.feature",
+      "entities": [
+        "{Prefix}FTWF01{Suffix}",
+        "Workflow Diagram",
+        "DIFFUSION"
+      ],
+      "module": "final"
+    }
+  },
+  {
+    "id": "353e48100734",
+    "text": "And I modify instance \"{Prefix}FTWF01{Suffix}\" on diagram \"Workflow Diagram\"",
+    "metadata": {
+      "keyword": "and",
+      "step_text": "I modify instance \"{Prefix}FTWF01{Suffix}\" on diagram \"Workflow Diagram\"",
+      "source_feature": "63.114 Final Test Workflow.feature",
+      "entities": [
+        "{Prefix}FTWF01{Suffix}",
+        "Workflow Diagram"
+      ],
+      "module": "final"
+    }
+  },
+  {
+    "id": "3ac56d4020a0",
+    "text": "And I modify instance \"{Prefix}FTWF01_A{Suffix}\" on diagram \"Workflow Diagram\"",
+    "metadata": {
+      "keyword": "and",
+      "step_text": "I modify instance \"{Prefix}FTWF01_A{Suffix}\" on diagram \"Workflow Diagram\"",
+      "source_feature": "63.114 Final Test Workflow.feature",
+      "entities": [
+        "{Prefix}FTWF01_A{Suffix}",
+        "Workflow Diagram"
+      ],
+      "module": "final"
+    }
+  },
+  {
+    "id": "31b2b13dae00",
+    "text": "Then I should see \"error\" message containing \"Final Test Workflow '{Prefix}FTWF01{Suffix}' revision '3' already exists.\"",
+    "metadata": {
+      "keyword": "then",
+      "step_text": "I should see \"error\" message containing \"Final Test Workflow '{Prefix}FTWF01{Suffix}' revision '3' already exists.\"",
+      "source_feature": "63.114 Final Test Workflow.feature",
+      "entities": [
+        "error",
+        "revision",
+        "Final Test Workflow '{Prefix}FTWF01{Suffix}' revision '3' already exists."
+      ],
+      "module": "final"
+    }
+  },
+  {
+    "id": "87616cb6affc",
+    "text": "Then I should see \"success\" message containing \"New Final Test Workflow revision '{Prefix}FTWF01{Suffix} (4)' added on...\"",
+    "metadata": {
+      "keyword": "then",
+      "step_text": "I should see \"success\" message containing \"New Final Test Workflow revision '{Prefix}FTWF01{Suffix} (4)' added on...\"",
+      "source_feature": "63.114 Final Test Workflow.feature",
+      "entities": [
+        "revision",
+        "success",
+        "New Final Test Workflow revision '{Prefix}FTWF01{Suffix} (4)' added on..."
+      ],
+      "module": "final"
+    }
+  },
+  {
+    "id": "6b6e6e15bf85",
+    "text": "Then I should see \"success\" message containing \"Final Test Workflow '{Prefix}FTWF02{Suffix} (1)*' added on...\"",
+    "metadata": {
+      "keyword": "then",
+      "step_text": "I should see \"success\" message containing \"Final Test Workflow '{Prefix}FTWF02{Suffix} (1)*' added on...\"",
+      "source_feature": "63.114 Final Test Workflow.feature",
+      "entities": [
+        "Final Test Workflow '{Prefix}FTWF02{Suffix} (1)*' added on...",
+        "success"
+      ],
+      "module": "final"
+    }
+  },
+  {
+    "id": "ed011b2f4518",
+    "text": "And I delete path from instance \"Die Attach\" to instance \"DEPOSITION1\" on diagram \"Workflow Diagram\"",
+    "metadata": {
+      "keyword": "and",
+      "step_text": "I delete path from instance \"Die Attach\" to instance \"DEPOSITION1\" on diagram \"Workflow Diagram\"",
+      "source_feature": "63.114 Final Test Workflow.feature",
+      "entities": [
+        "Workflow Diagram",
+        "DEPOSITION1",
+        "Die Attach"
+      ],
+      "module": "final"
+    }
+  },
+  {
+    "id": "6d6ad93d6d3a",
+    "text": "And I delete instance \"DEPOSITION1\" on diagram \"Workflow Diagram\"",
+    "metadata": {
+      "keyword": "and",
+      "step_text": "I delete instance \"DEPOSITION1\" on diagram \"Workflow Diagram\"",
+      "source_feature": "63.114 Final Test Workflow.feature",
+      "entities": [
+        "Workflow Diagram",
+        "DEPOSITION1"
+      ],
+      "module": "final"
+    }
+  },
+  {
+    "id": "0a1e972c45ca",
+    "text": "Then I should see \"error\" message containing \"The Move Path 'INSPECT' cannot be deleted since it is in use by a PathSelector\"",
+    "metadata": {
+      "keyword": "then",
+      "step_text": "I should see \"error\" message containing \"The Move Path 'INSPECT' cannot be deleted since it is in use by a PathSelector\"",
+      "source_feature": "63.114 Final Test Workflow.feature",
+      "entities": [
+        "error",
+        "The Move Path 'INSPECT' cannot be deleted since it is in use by a PathSelector"
+      ],
+      "module": "final"
+    }
+  },
+  {
+    "id": "901b21881839",
+    "text": "And I populate page \"Final Test Workflow\" with",
+    "metadata": {
+      "keyword": "and",
+      "step_text": "I populate page \"Final Test Workflow\" with",
+      "source_feature": "63.114 Final Test Workflow.feature",
+      "entities": [
+        "Final Test Workflow"
+      ],
+      "module": "final"
+    }
+  },
+  {
+    "id": "8093b12c84a9",
+    "text": "Then I should see \"error\" message containing \"Final Test Workflow '{Prefix}FTWF01{Suffix}' already exists.\"",
+    "metadata": {
+      "keyword": "then",
+      "step_text": "I should see \"error\" message containing \"Final Test Workflow '{Prefix}FTWF01{Suffix}' already exists.\"",
+      "source_feature": "63.114 Final Test Workflow.feature",
+      "entities": [
+        "error",
+        "Final Test Workflow '{Prefix}FTWF01{Suffix}' already exists."
+      ],
+      "module": "final"
+    }
+  },
+  {
+    "id": "be02f9057a40",
+    "text": "Then I should see \"success\" message containing \"Final Test Workflow '{Prefix}FTWF01{Suffix} (2)*' updated on...\"",
+    "metadata": {
+      "keyword": "then",
+      "step_text": "I should see \"success\" message containing \"Final Test Workflow '{Prefix}FTWF01{Suffix} (2)*' updated on...\"",
+      "source_feature": "63.114 Final Test Workflow.feature",
+      "entities": [
+        "Final Test Workflow '{Prefix}FTWF01{Suffix} (2)*' updated on...",
+        "success"
+      ],
+      "module": "final"
+    }
+  },
+  {
+    "id": "19866b11173c",
+    "text": "Then I should see \"success\" message containing \"Final Test Workflow '{Prefix}FTWF01{Suffix} (3)' deleted on...\"",
+    "metadata": {
+      "keyword": "then",
+      "step_text": "I should see \"success\" message containing \"Final Test Workflow '{Prefix}FTWF01{Suffix} (3)' deleted on...\"",
+      "source_feature": "63.114 Final Test Workflow.feature",
+      "entities": [
+        "Final Test Workflow '{Prefix}FTWF01{Suffix} (3)' deleted on...",
+        "success"
+      ],
+      "module": "final"
+    }
+  },
+  {
+    "id": "435f59267be2",
+    "text": "Then I should see \"success\" message containing \"All revisions for Final Test Workflow '{Prefix}NotesCharLim{Suffix}' deleted on\"",
+    "metadata": {
+      "keyword": "then",
+      "step_text": "I should see \"success\" message containing \"All revisions for Final Test Workflow '{Prefix}NotesCharLim{Suffix}' deleted on\"",
+      "source_feature": "63.114 Final Test Workflow.feature",
+      "entities": [
+        "revision",
+        "All revisions for Final Test Workflow '{Prefix}NotesCharLim{Suffix}' deleted on",
+        "success"
+      ],
+      "module": "final"
+    }
+  },
+  {
+    "id": "63f19be2627f",
+    "text": "Then I should see \"success\" message containing \"Final Test Workflow '{Prefix}NotesCharLim{Suffix} (1)*' added on\"",
+    "metadata": {
+      "keyword": "then",
+      "step_text": "I should see \"success\" message containing \"Final Test Workflow '{Prefix}NotesCharLim{Suffix} (1)*' added on\"",
+      "source_feature": "63.114 Final Test Workflow.feature",
+      "entities": [
+        "success",
+        "Final Test Workflow '{Prefix}NotesCharLim{Suffix} (1)*' added on"
+      ],
+      "module": "final"
+    }
+  },
+  {
+    "id": "a426490e8342",
+    "text": "Then I should see \"success\" message containing \"Final Test Workflow '{Prefix}FTWF02{Suffix} (1)*' updated on...\"",
+    "metadata": {
+      "keyword": "then",
+      "step_text": "I should see \"success\" message containing \"Final Test Workflow '{Prefix}FTWF02{Suffix} (1)*' updated on...\"",
+      "source_feature": "63.114 Final Test Workflow.feature",
+      "entities": [
+        "success",
+        "Final Test Workflow '{Prefix}FTWF02{Suffix} (1)*' updated on..."
+      ],
+      "module": "final"
+    }
+  },
+  {
+    "id": "e8e124ce0d12",
+    "text": "And I search \"C\" in picklist \"Specs\"",
+    "metadata": {
+      "keyword": "and",
+      "step_text": "I search \"C\" in picklist \"Specs\"",
+      "source_feature": "63.114 Final Test Workflow.feature",
+      "entities": [
+        "C",
+        "Specs"
+      ],
+      "module": "final"
+    }
+  },
+  {
+    "id": "78a53189302f",
+    "text": "Then I should see level \"1\" of picklist \"Specs\" with",
+    "metadata": {
+      "keyword": "then",
+      "step_text": "I should see level \"1\" of picklist \"Specs\" with",
+      "source_feature": "63.114 Final Test Workflow.feature",
+      "entities": [
+        "Specs",
+        "1"
+      ],
+      "module": "final"
+    }
+  },
+  {
+    "id": "0d0b59037d88",
+    "text": "And I search \"F\" in picklist \"Workflows\"",
+    "metadata": {
+      "keyword": "and",
+      "step_text": "I search \"F\" in picklist \"Workflows\"",
+      "source_feature": "63.114 Final Test Workflow.feature",
+      "entities": [
+        "Workflows",
+        "F"
+      ],
+      "module": "final"
+    }
+  },
+  {
+    "id": "e51ca99821b3",
+    "text": "Then I should see level \"1\" of picklist \"Workflows\" with",
+    "metadata": {
+      "keyword": "then",
+      "step_text": "I should see level \"1\" of picklist \"Workflows\" with",
+      "source_feature": "63.114 Final Test Workflow.feature",
+      "entities": [
+        "Workflows",
+        "1"
+      ],
+      "module": "final"
+    }
+  }
+]

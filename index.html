@@ -1,0 +1,1207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gherkin RAG Generator</title>
+  <meta name="description" content="AI-powered Gherkin feature file generator using RAG retrieval from your existing test suite." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <style>
+    /* ── Design tokens ──────────────────────────────────────────────────── */
+    :root {
+      --bg-base:       #0d0f14;
+      --bg-surface:    #141720;
+      --bg-elevated:   #1c2030;
+      --bg-card:       #212638;
+      --bg-input:      #181b27;
+
+      --accent-primary:   #6c63ff;
+      --accent-secondary: #a78bfa;
+      --accent-glow:      rgba(108, 99, 255, 0.35);
+      --accent-green:     #34d399;
+      --accent-amber:     #fbbf24;
+      --accent-red:       #f87171;
+
+      --text-primary:   #f0f2ff;
+      --text-secondary: #8b94b8;
+      --text-muted:     #4e5a7a;
+      --text-code:      #a5f3fc;
+
+      --border:         rgba(255,255,255,0.07);
+      --border-active:  rgba(108,99,255,0.55);
+
+      --radius-sm:  6px;
+      --radius-md:  10px;
+      --radius-lg:  16px;
+      --radius-xl:  24px;
+
+      --shadow-card: 0 4px 24px rgba(0,0,0,0.45);
+      --shadow-glow: 0 0 32px var(--accent-glow);
+
+      --transition: 0.22s cubic-bezier(0.4,0,0.2,1);
+    }
+
+    /* ── Reset & base ───────────────────────────────────────────────────── */
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: 'Inter', system-ui, sans-serif;
+      background: var(--bg-base);
+      color: var(--text-primary);
+      min-height: 100vh;
+      overflow-x: hidden;
+    }
+
+    /* ── Animated background ────────────────────────────────────────────── */
+    body::before {
+      content: '';
+      position: fixed;
+      inset: 0;
+      background:
+        radial-gradient(ellipse 80% 50% at 20% 0%, rgba(108,99,255,0.12) 0%, transparent 60%),
+        radial-gradient(ellipse 60% 40% at 85% 80%, rgba(167,139,250,0.08) 0%, transparent 55%);
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    /* ── Layout ─────────────────────────────────────────────────────────── */
+    .app-wrapper {
+      position: relative;
+      z-index: 1;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 24px 80px;
+    }
+
+    /* ── Header ─────────────────────────────────────────────────────────── */
+    .header {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      padding: 36px 0 40px;
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 40px;
+    }
+
+    .header-logo {
+      width: 44px;
+      height: 44px;
+      background: linear-gradient(135deg, var(--accent-primary), var(--accent-secondary));
+      border-radius: var(--radius-md);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 22px;
+      box-shadow: var(--shadow-glow);
+      flex-shrink: 0;
+    }
+
+    .header-text h1 {
+      font-size: 1.45rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      background: linear-gradient(90deg, var(--text-primary) 40%, var(--accent-secondary));
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+
+    .header-text p {
+      font-size: 0.82rem;
+      color: var(--text-secondary);
+      margin-top: 3px;
+    }
+
+    .header-badge {
+      margin-left: auto;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.75rem;
+      color: var(--text-secondary);
+    }
+
+    .status-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--accent-green);
+      box-shadow: 0 0 6px var(--accent-green);
+      animation: pulse 2s infinite;
+    }
+
+    @keyframes pulse {
+      0%, 100% { opacity: 1; }
+      50%       { opacity: 0.45; }
+    }
+
+    /* ── Main grid ───────────────────────────────────────────────────────── */
+    .main-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 24px;
+      align-items: start;
+    }
+
+    @media (max-width: 860px) {
+      .main-grid { grid-template-columns: 1fr; }
+    }
+
+    /* ── Cards ───────────────────────────────────────────────────────────── */
+    .card {
+      background: var(--bg-surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 24px;
+      box-shadow: var(--shadow-card);
+      transition: border-color var(--transition);
+    }
+
+    .card:focus-within {
+      border-color: var(--border-active);
+      box-shadow: var(--shadow-card), var(--shadow-glow);
+    }
+
+    .card-title {
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--text-secondary);
+      margin-bottom: 18px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .card-title-icon {
+      width: 20px;
+      height: 20px;
+      border-radius: 5px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 11px;
+    }
+
+    .icon-purple { background: rgba(108,99,255,0.18); color: var(--accent-primary); }
+    .icon-green  { background: rgba(52,211,153,0.15); color: var(--accent-green); }
+    .icon-amber  { background: rgba(251,191,36,0.15); color: var(--accent-amber); }
+
+    /* ── Form controls ───────────────────────────────────────────────────── */
+    .form-group { margin-bottom: 16px; }
+
+    label {
+      display: block;
+      font-size: 0.8rem;
+      font-weight: 500;
+      color: var(--text-secondary);
+      margin-bottom: 7px;
+    }
+
+    label span.required { color: var(--accent-primary); margin-left: 3px; }
+
+    input[type="text"],
+    input[type="number"],
+    select,
+    textarea {
+      width: 100%;
+      background: var(--bg-input);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      color: var(--text-primary);
+      font-family: 'Inter', sans-serif;
+      font-size: 0.88rem;
+      padding: 10px 13px;
+      outline: none;
+      transition: border-color var(--transition), box-shadow var(--transition);
+      appearance: none;
+    }
+
+    input:focus, select:focus, textarea:focus {
+      border-color: var(--accent-primary);
+      box-shadow: 0 0 0 3px rgba(108,99,255,0.15);
+    }
+
+    textarea {
+      resize: vertical;
+      min-height: 100px;
+      line-height: 1.55;
+    }
+
+    .input-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+    }
+
+    /* ── Scenario count stepper ───────────────────────────────────────────── */
+    .stepper {
+      display: flex;
+      align-items: center;
+      gap: 0;
+      width: fit-content;
+    }
+
+    .stepper-btn {
+      width: 34px;
+      height: 34px;
+      background: var(--bg-elevated);
+      border: 1px solid var(--border);
+      color: var(--text-primary);
+      font-size: 18px;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: background var(--transition);
+      line-height: 1;
+    }
+
+    .stepper-btn:first-child { border-radius: var(--radius-sm) 0 0 var(--radius-sm); }
+    .stepper-btn:last-child  { border-radius: 0 var(--radius-sm) var(--radius-sm) 0; }
+
+    .stepper-btn:hover { background: var(--bg-card); color: var(--accent-primary); }
+
+    .stepper-value {
+      width: 44px;
+      height: 34px;
+      background: var(--bg-input);
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+      border-left: none;
+      border-right: none;
+      text-align: center;
+      font-size: 0.88rem;
+      font-weight: 600;
+      color: var(--text-primary);
+      outline: none;
+    }
+
+    /* ── Tags input ───────────────────────────────────────────────────────── */
+    .tags-input-wrapper {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      background: var(--bg-input);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      padding: 7px 10px;
+      cursor: text;
+      transition: border-color var(--transition), box-shadow var(--transition);
+    }
+
+    .tags-input-wrapper:focus-within {
+      border-color: var(--accent-primary);
+      box-shadow: 0 0 0 3px rgba(108,99,255,0.15);
+    }
+
+    .tag-chip {
+      display: flex;
+      align-items: center;
+      gap: 5px;
+      background: rgba(108,99,255,0.18);
+      color: var(--accent-secondary);
+      font-size: 0.78rem;
+      font-weight: 500;
+      padding: 3px 9px 3px 10px;
+      border-radius: 20px;
+      border: 1px solid rgba(108,99,255,0.3);
+      animation: tagIn 0.15s ease;
+    }
+
+    @keyframes tagIn {
+      from { opacity: 0; transform: scale(0.85); }
+      to   { opacity: 1; transform: scale(1); }
+    }
+
+    .tag-chip button {
+      background: none;
+      border: none;
+      color: var(--accent-secondary);
+      cursor: pointer;
+      font-size: 14px;
+      line-height: 1;
+      padding: 0;
+      opacity: 0.6;
+      transition: opacity var(--transition);
+    }
+
+    .tag-chip button:hover { opacity: 1; }
+
+    .tags-real-input {
+      flex: 1;
+      min-width: 80px;
+      background: transparent;
+      border: none;
+      color: var(--text-primary);
+      font-family: 'Inter', sans-serif;
+      font-size: 0.88rem;
+      outline: none;
+    }
+
+    .tags-hint { font-size: 0.73rem; color: var(--text-muted); margin-top: 5px; }
+
+    /* ── Generate button ─────────────────────────────────────────────────── */
+    .btn-generate {
+      width: 100%;
+      padding: 14px;
+      background: linear-gradient(135deg, var(--accent-primary), #8b5cf6);
+      border: none;
+      border-radius: var(--radius-md);
+      color: #fff;
+      font-family: 'Inter', sans-serif;
+      font-size: 0.95rem;
+      font-weight: 600;
+      letter-spacing: 0.02em;
+      cursor: pointer;
+      margin-top: 8px;
+      position: relative;
+      overflow: hidden;
+      transition: opacity var(--transition), transform var(--transition), box-shadow var(--transition);
+      box-shadow: 0 4px 18px rgba(108,99,255,0.4);
+    }
+
+    .btn-generate::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(135deg, rgba(255,255,255,0.12) 0%, transparent 60%);
+    }
+
+    .btn-generate:hover:not(:disabled) {
+      opacity: 0.93;
+      transform: translateY(-1px);
+      box-shadow: 0 8px 28px rgba(108,99,255,0.55);
+    }
+
+    .btn-generate:active:not(:disabled) { transform: translateY(0); }
+
+    .btn-generate:disabled {
+      opacity: 0.55;
+      cursor: not-allowed;
+    }
+
+    .btn-inner {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 9px;
+      position: relative;
+      z-index: 1;
+    }
+
+    /* ── Spinner ─────────────────────────────────────────────────────────── */
+    .spinner {
+      width: 16px;
+      height: 16px;
+      border: 2px solid rgba(255,255,255,0.35);
+      border-top-color: #fff;
+      border-radius: 50%;
+      animation: spin 0.7s linear infinite;
+    }
+
+    @keyframes spin { to { transform: rotate(360deg); } }
+
+    /* ── Output panel ────────────────────────────────────────────────────── */
+    .output-panel {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    /* ── Sources section ─────────────────────────────────────────────────── */
+    .sources-list {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .source-chip {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      background: var(--bg-elevated);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      padding: 9px 13px;
+      font-size: 0.8rem;
+      color: var(--text-secondary);
+      animation: fadeSlideIn 0.3s ease both;
+    }
+
+    @keyframes fadeSlideIn {
+      from { opacity: 0; transform: translateY(6px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+
+    .source-chip svg { flex-shrink: 0; color: var(--accent-green); }
+
+    .source-chip-title {
+      font-weight: 500;
+      color: var(--text-primary);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    /* ── Gherkin output box ──────────────────────────────────────────────── */
+    .gherkin-box {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      box-shadow: var(--shadow-card);
+      animation: fadeSlideIn 0.35s ease both;
+    }
+
+    .gherkin-toolbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 12px 18px;
+      background: var(--bg-elevated);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .gherkin-toolbar-left {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .gherkin-lang-badge {
+      font-size: 0.72rem;
+      font-weight: 600;
+      letter-spacing: 0.07em;
+      text-transform: uppercase;
+      color: var(--accent-secondary);
+      background: rgba(167,139,250,0.12);
+      border: 1px solid rgba(167,139,250,0.25);
+      border-radius: 4px;
+      padding: 2px 8px;
+    }
+
+    .gherkin-filename {
+      font-size: 0.8rem;
+      color: var(--text-secondary);
+      font-family: 'JetBrains Mono', monospace;
+    }
+
+    .btn-copy {
+      display: flex;
+      align-items: center;
+      gap: 7px;
+      background: rgba(108,99,255,0.12);
+      border: 1px solid rgba(108,99,255,0.3);
+      border-radius: var(--radius-sm);
+      color: var(--accent-secondary);
+      font-family: 'Inter', sans-serif;
+      font-size: 0.8rem;
+      font-weight: 600;
+      padding: 6px 13px;
+      cursor: pointer;
+      transition: background var(--transition), border-color var(--transition), transform var(--transition);
+    }
+
+    .btn-copy:hover {
+      background: rgba(108,99,255,0.22);
+      border-color: rgba(108,99,255,0.55);
+      transform: translateY(-1px);
+    }
+
+    .btn-copy.copied {
+      background: rgba(52,211,153,0.12);
+      border-color: rgba(52,211,153,0.35);
+      color: var(--accent-green);
+    }
+
+    .gherkin-code {
+      font-family: 'JetBrains Mono', 'Courier New', monospace;
+      font-size: 0.82rem;
+      line-height: 1.7;
+      color: var(--text-primary);
+      padding: 20px 22px;
+      white-space: pre;
+      overflow-x: auto;
+      max-height: 520px;
+      overflow-y: auto;
+    }
+
+    /* Gherkin syntax highlighting */
+    .gherkin-code .kw-feature   { color: #c084fc; font-weight: 600; }
+    .gherkin-code .kw-scenario  { color: #60a5fa; font-weight: 600; }
+    .gherkin-code .kw-step      { color: #34d399; font-weight: 500; }
+    .gherkin-code .kw-tag       { color: var(--accent-amber); }
+    .gherkin-code .kw-comment   { color: var(--text-muted); font-style: italic; }
+    .gherkin-code .kw-examples  { color: #f472b6; font-weight: 600; }
+    .gherkin-code .kw-table     { color: #a5f3fc; }
+    .gherkin-code .kw-string    { color: #fde68a; }
+
+    /* ── Warning banner ──────────────────────────────────────────────────── */
+    .warning-banner {
+      display: flex;
+      align-items: flex-start;
+      gap: 11px;
+      background: rgba(251,191,36,0.07);
+      border: 1px solid rgba(251,191,36,0.22);
+      border-radius: var(--radius-md);
+      padding: 13px 16px;
+      font-size: 0.82rem;
+      color: var(--accent-amber);
+      line-height: 1.5;
+      animation: fadeSlideIn 0.3s ease both;
+    }
+
+    /* ── Error banner ────────────────────────────────────────────────────── */
+    .error-banner {
+      display: flex;
+      align-items: flex-start;
+      gap: 11px;
+      background: rgba(248,113,113,0.07);
+      border: 1px solid rgba(248,113,113,0.22);
+      border-radius: var(--radius-md);
+      padding: 13px 16px;
+      font-size: 0.82rem;
+      color: var(--accent-red);
+      line-height: 1.5;
+      animation: fadeSlideIn 0.3s ease both;
+    }
+
+    /* ── Empty state ─────────────────────────────────────────────────────── */
+    .empty-state {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 14px;
+      padding: 60px 30px;
+      text-align: center;
+      background: var(--bg-surface);
+      border: 1px dashed var(--border);
+      border-radius: var(--radius-lg);
+    }
+
+    .empty-icon {
+      width: 56px;
+      height: 56px;
+      border-radius: 50%;
+      background: rgba(108,99,255,0.08);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 26px;
+    }
+
+    .empty-state h3 {
+      font-size: 1rem;
+      font-weight: 600;
+      color: var(--text-secondary);
+    }
+
+    .empty-state p {
+      font-size: 0.82rem;
+      color: var(--text-muted);
+      max-width: 260px;
+      line-height: 1.55;
+    }
+
+    /* ── Pipeline steps (visual flow) ────────────────────────────────────── */
+    .pipeline {
+      display: flex;
+      align-items: center;
+      gap: 0;
+      margin-bottom: 36px;
+      overflow-x: auto;
+      padding-bottom: 4px;
+    }
+
+    .pipeline-step {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-shrink: 0;
+    }
+
+    .pipeline-node {
+      display: flex;
+      align-items: center;
+      gap: 9px;
+      background: var(--bg-surface);
+      border: 1px solid var(--border);
+      border-radius: 30px;
+      padding: 7px 15px 7px 10px;
+      font-size: 0.77rem;
+      font-weight: 500;
+      color: var(--text-secondary);
+      transition: border-color var(--transition), color var(--transition);
+      white-space: nowrap;
+    }
+
+    .pipeline-node.active {
+      border-color: var(--accent-primary);
+      color: var(--accent-secondary);
+      box-shadow: 0 0 14px rgba(108,99,255,0.25);
+    }
+
+    .pipeline-node.done {
+      border-color: rgba(52,211,153,0.4);
+      color: var(--accent-green);
+    }
+
+    .pipeline-dot {
+      width: 20px;
+      height: 20px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 10px;
+      font-weight: 700;
+    }
+
+    .pipeline-step:not(:last-child) .pipeline-arrow {
+      width: 32px;
+      height: 1px;
+      background: var(--border);
+      flex-shrink: 0;
+      position: relative;
+    }
+
+    .pipeline-step:not(:last-child) .pipeline-arrow::after {
+      content: '›';
+      position: absolute;
+      right: -6px;
+      top: -8px;
+      color: var(--text-muted);
+      font-size: 14px;
+    }
+
+    /* ── Scrollbar ───────────────────────────────────────────────────────── */
+    ::-webkit-scrollbar { width: 6px; height: 6px; }
+    ::-webkit-scrollbar-track { background: transparent; }
+    ::-webkit-scrollbar-thumb { background: rgba(255,255,255,0.1); border-radius: 3px; }
+    ::-webkit-scrollbar-thumb:hover { background: rgba(255,255,255,0.18); }
+  </style>
+</head>
+<body>
+  <div class="app-wrapper">
+
+    <!-- Header -->
+    <header class="header">
+      <div class="header-logo">🥒</div>
+      <div class="header-text">
+        <h1>Gherkin RAG Generator</h1>
+        <p>AI-powered BDD feature file generation from your existing test suite</p>
+      </div>
+      <div class="header-badge">
+        <div class="status-dot"></div>
+        RAG Pipeline Active
+      </div>
+    </header>
+
+    <!-- Pipeline visual -->
+    <div class="pipeline">
+      <div class="pipeline-step" id="pipe-step-1">
+        <div class="pipeline-node" id="pipe-node-1">
+          <div class="pipeline-dot" style="background:rgba(108,99,255,0.18);color:var(--accent-primary)">1</div>
+          .feature Scraper
+        </div>
+        <div class="pipeline-arrow"></div>
+      </div>
+      <div class="pipeline-step" id="pipe-step-2">
+        <div class="pipeline-node" id="pipe-node-2">
+          <div class="pipeline-dot" style="background:rgba(108,99,255,0.18);color:var(--accent-primary)">2</div>
+          pgvector Ingest
+        </div>
+        <div class="pipeline-arrow"></div>
+      </div>
+      <div class="pipeline-step" id="pipe-step-3">
+        <div class="pipeline-node" id="pipe-node-3">
+          <div class="pipeline-dot" style="background:rgba(108,99,255,0.18);color:var(--accent-primary)">3</div>
+          Embed Query
+        </div>
+        <div class="pipeline-arrow"></div>
+      </div>
+      <div class="pipeline-step" id="pipe-step-4">
+        <div class="pipeline-node" id="pipe-node-4">
+          <div class="pipeline-dot" style="background:rgba(108,99,255,0.18);color:var(--accent-primary)">4</div>
+          RAG Retrieval
+        </div>
+        <div class="pipeline-arrow"></div>
+      </div>
+      <div class="pipeline-step" id="pipe-step-5">
+        <div class="pipeline-node" id="pipe-node-5">
+          <div class="pipeline-dot" style="background:rgba(108,99,255,0.18);color:var(--accent-primary)">5</div>
+          LLM Generation
+        </div>
+      </div>
+    </div>
+
+    <!-- Main content -->
+    <div class="main-grid">
+
+      <!-- LEFT: Input form -->
+      <div class="card" id="input-card">
+        <div class="card-title">
+          <div class="card-title-icon icon-purple">✦</div>
+          Generate Feature File
+        </div>
+
+        <!-- Prompt -->
+        <div class="form-group">
+          <label for="prompt-input">Describe what to test <span class="required">*</span></label>
+          <textarea
+            id="prompt-input"
+            placeholder="e.g. Create modeling object linking a product to a factory with validation rules and audit logging"
+            rows="4"
+          ></textarea>
+        </div>
+
+        <!-- FF Name + Number -->
+        <div class="input-row">
+          <div class="form-group" style="margin-bottom:0">
+            <label for="ff-name">Feature Name <span class="required">*</span></label>
+            <input type="text" id="ff-name" placeholder="e.g. Product Factory Link" />
+          </div>
+          <div class="form-group" style="margin-bottom:0">
+            <label for="ff-number">FF Number <span class="required">*</span></label>
+            <input type="text" id="ff-number" placeholder="e.g. FF-042" />
+          </div>
+        </div>
+
+        <!-- Module filter -->
+        <div class="form-group" style="margin-top:16px">
+          <label for="module-select">Domain Module (optional)</label>
+          <select id="module-select">
+            <option value="">— All modules —</option>
+          </select>
+        </div>
+
+        <!-- Tags -->
+        <div class="form-group">
+          <label>Additional Tags (optional)</label>
+          <div class="tags-input-wrapper" id="tags-wrapper">
+            <input
+              type="text"
+              class="tags-real-input"
+              id="tags-input"
+              placeholder="@smoke @regression ..."
+            />
+          </div>
+          <div class="tags-hint">Press Space or Enter to add a tag</div>
+        </div>
+
+        <!-- Scenario count -->
+        <div class="form-group">
+          <label>Number of Scenarios</label>
+          <div class="stepper">
+            <button class="stepper-btn" id="stepper-minus" aria-label="Decrease">−</button>
+            <input class="stepper-value" type="number" id="scenario-count" value="3" min="1" max="10" readonly />
+            <button class="stepper-btn" id="stepper-plus" aria-label="Increase">+</button>
+          </div>
+        </div>
+
+        <!-- API endpoint config -->
+        <div class="form-group">
+          <label for="api-endpoint">API Endpoint</label>
+          <input type="text" id="api-endpoint" value="http://localhost:5000/api/gherkin/generate" />
+        </div>
+
+        <button class="btn-generate" id="btn-generate" onclick="handleGenerate()">
+          <span class="btn-inner" id="btn-inner-content">
+            <svg width="16" height="16" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z"/>
+            </svg>
+            Generate Gherkin
+          </span>
+        </button>
+      </div>
+
+      <!-- RIGHT: Output -->
+      <div class="output-panel" id="output-panel">
+        <!-- Empty state -->
+        <div class="empty-state" id="empty-state">
+          <div class="empty-icon">🥒</div>
+          <h3>Ready to generate</h3>
+          <p>Fill in the form and click Generate — the RAG pipeline will find the best matching scenarios from your test suite and produce new Gherkin.</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <script>
+    // ── State ───────────────────────────────────────────────────────────────
+    const state = {
+      tags: [],
+      loading: false,
+      scenarioCount: 3,
+    };
+
+    // ── Tags widget ─────────────────────────────────────────────────────────
+    const tagsInput   = document.getElementById('tags-input');
+    const tagsWrapper = document.getElementById('tags-wrapper');
+
+    tagsWrapper.addEventListener('click', () => tagsInput.focus());
+
+    tagsInput.addEventListener('keydown', (e) => {
+      if ((e.key === ' ' || e.key === 'Enter') && tagsInput.value.trim()) {
+        e.preventDefault();
+        addTag(tagsInput.value.trim());
+        tagsInput.value = '';
+      }
+      if (e.key === 'Backspace' && !tagsInput.value && state.tags.length) {
+        removeTag(state.tags.length - 1);
+      }
+    });
+
+    function addTag(raw) {
+      let tag = raw.startsWith('@') ? raw : '@' + raw;
+      if (!state.tags.includes(tag)) {
+        state.tags.push(tag);
+        renderTags();
+      }
+    }
+
+    function removeTag(idx) {
+      state.tags.splice(idx, 1);
+      renderTags();
+    }
+
+    function renderTags() {
+      // Remove existing chips
+      tagsWrapper.querySelectorAll('.tag-chip').forEach(c => c.remove());
+      // Re-insert before input
+      state.tags.forEach((tag, idx) => {
+        const chip = document.createElement('div');
+        chip.className = 'tag-chip';
+        chip.innerHTML = `${tag}<button onclick="removeTag(${idx})" aria-label="Remove ${tag}">×</button>`;
+        tagsWrapper.insertBefore(chip, tagsInput);
+      });
+    }
+
+    // ── Stepper ─────────────────────────────────────────────────────────────
+    document.getElementById('stepper-minus').addEventListener('click', () => {
+      if (state.scenarioCount > 1) {
+        state.scenarioCount--;
+        document.getElementById('scenario-count').value = state.scenarioCount;
+      }
+    });
+    document.getElementById('stepper-plus').addEventListener('click', () => {
+      if (state.scenarioCount < 10) {
+        state.scenarioCount++;
+        document.getElementById('scenario-count').value = state.scenarioCount;
+      }
+    });
+
+    // ── Pipeline animation ──────────────────────────────────────────────────
+    const PIPELINE_STEPS = ['pipe-node-1','pipe-node-2','pipe-node-3','pipe-node-4','pipe-node-5'];
+    let pipelineTimer = null;
+    let pipelineIdx   = 0;
+
+    function startPipelineAnimation() {
+      PIPELINE_STEPS.forEach(id => {
+        const el = document.getElementById(id);
+        el.classList.remove('active','done');
+      });
+      pipelineIdx = 0;
+      clearInterval(pipelineTimer);
+      pipelineTimer = setInterval(() => {
+        if (pipelineIdx > 0) {
+          document.getElementById(PIPELINE_STEPS[pipelineIdx - 1]).classList.replace('active','done');
+        }
+        if (pipelineIdx < PIPELINE_STEPS.length) {
+          document.getElementById(PIPELINE_STEPS[pipelineIdx]).classList.add('active');
+          pipelineIdx++;
+        } else {
+          clearInterval(pipelineTimer);
+        }
+      }, 700);
+    }
+
+    function finishPipelineAnimation(success = true) {
+      clearInterval(pipelineTimer);
+      PIPELINE_STEPS.forEach(id => {
+        const el = document.getElementById(id);
+        el.classList.remove('active');
+        if (success) el.classList.add('done');
+        else el.classList.remove('done');
+      });
+    }
+
+    // ── Load modules on startup ─────────────────────────────────────────────
+    async function loadModules() {
+      const apiBase = document.getElementById('api-endpoint').value
+        .replace('/generate', '/modules');
+      try {
+        const res = await fetch(apiBase);
+        if (!res.ok) return;
+        const data = await res.json();
+        const sel  = document.getElementById('module-select');
+        (data.modules || []).forEach(m => {
+          const opt = document.createElement('option');
+          opt.value = m;
+          opt.textContent = m.charAt(0).toUpperCase() + m.slice(1);
+          sel.appendChild(opt);
+        });
+      } catch (_) { /* silently ignore if API not reachable */ }
+    }
+
+    loadModules();
+
+    // ── Generate ────────────────────────────────────────────────────────────
+    async function handleGenerate() {
+      const prompt     = document.getElementById('prompt-input').value.trim();
+      const featureName = document.getElementById('ff-name').value.trim();
+      const featureNum  = document.getElementById('ff-number').value.trim();
+
+      // Validation
+      if (!prompt)       return shake('prompt-input',  'Please describe what to test.');
+      if (!featureName)  return shake('ff-name',       'Feature name is required.');
+      if (!featureNum)   return shake('ff-number',     'FF number is required.');
+
+      const module = document.getElementById('module-select').value || undefined;
+      const apiUrl = document.getElementById('api-endpoint').value.trim();
+
+      const body = {
+        prompt:        prompt,
+        featureName:   featureName,
+        featureNumber: featureNum,
+        scenarioCount: state.scenarioCount,
+        tags:          state.tags.length ? state.tags : undefined,
+        module:        module,
+      };
+
+      // UI: loading state
+      setLoading(true);
+      startPipelineAnimation();
+      clearOutput();
+
+      try {
+        const res  = await fetch(apiUrl, {
+          method:  'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body:    JSON.stringify(body),
+        });
+
+        if (!res.ok) {
+          const errText = await res.text();
+          throw new Error(`API error ${res.status}: ${errText}`);
+        }
+
+        const data = await res.json();
+        finishPipelineAnimation(true);
+        renderOutput(data, featureName, featureNum);
+
+      } catch (err) {
+        finishPipelineAnimation(false);
+        renderError(err.message);
+      } finally {
+        setLoading(false);
+      }
+    }
+
+    // ── UI helpers ──────────────────────────────────────────────────────────
+    function setLoading(loading) {
+      state.loading = loading;
+      const btn   = document.getElementById('btn-generate');
+      const inner = document.getElementById('btn-inner-content');
+      btn.disabled = loading;
+      inner.innerHTML = loading
+        ? `<div class="spinner"></div> Generating…`
+        : `<svg width="16" height="16" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+             <path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z"/>
+           </svg> Generate Gherkin`;
+    }
+
+    function clearOutput() {
+      document.getElementById('output-panel').innerHTML = '';
+    }
+
+    function shake(id, msg) {
+      const el = document.getElementById(id);
+      el.style.borderColor = 'var(--accent-red)';
+      el.style.boxShadow   = '0 0 0 3px rgba(248,113,113,0.18)';
+      el.focus();
+      setTimeout(() => {
+        el.style.borderColor = '';
+        el.style.boxShadow   = '';
+      }, 2000);
+      // show inline hint
+      const parent = el.closest('.form-group') || el.parentElement;
+      let hint = parent.querySelector('.field-error');
+      if (!hint) {
+        hint = document.createElement('div');
+        hint.className = 'tags-hint field-error';
+        hint.style.color = 'var(--accent-red)';
+        parent.appendChild(hint);
+      }
+      hint.textContent = msg;
+      setTimeout(() => { if (hint) hint.remove(); }, 3000);
+    }
+
+    function renderError(msg) {
+      const panel = document.getElementById('output-panel');
+      panel.innerHTML = `
+        <div class="error-banner">
+          <svg width="18" height="18" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" style="flex-shrink:0;margin-top:1px">
+            <circle cx="12" cy="12" r="10"/>
+            <line x1="15" y1="9" x2="9" y2="15"/>
+            <line x1="9" y1="9" x2="15" y2="15"/>
+          </svg>
+          <div><strong>Generation failed</strong><br>${escapeHtml(msg)}</div>
+        </div>`;
+    }
+
+    function renderOutput(data, featureName, featureNumber) {
+      const panel = document.getElementById('output-panel');
+      panel.innerHTML = '';
+
+      // Warning banner
+      if (data.warning) {
+        const w = document.createElement('div');
+        w.className = 'warning-banner';
+        w.innerHTML = `
+          <svg width="18" height="18" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" style="flex-shrink:0;margin-top:1px">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M12 9v2m0 4h.01M10.29 3.86L1.82 18a2 2 0 001.71 3h16.94a2 2 0 001.71-3L13.71 3.86a2 2 0 00-3.42 0z"/>
+          </svg>
+          <div>${escapeHtml(data.warning)}</div>`;
+        panel.appendChild(w);
+      }
+
+      // Source scenarios
+      if (data.sourceScenarios?.length) {
+        const sourcesCard = document.createElement('div');
+        sourcesCard.className = 'card';
+        sourcesCard.innerHTML = `
+          <div class="card-title">
+            <div class="card-title-icon icon-green">◎</div>
+            Retrieved Reference Scenarios (${data.sourceScenarios.length})
+          </div>
+          <div class="sources-list" id="sources-list"></div>`;
+        panel.appendChild(sourcesCard);
+
+        const list = sourcesCard.querySelector('#sources-list');
+        data.sourceScenarios.forEach((title, i) => {
+          const chip = document.createElement('div');
+          chip.className = 'source-chip';
+          chip.style.animationDelay = (i * 0.06) + 's';
+          chip.innerHTML = `
+            <svg width="14" height="14" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+              <polyline points="20 6 9 17 4 12"/>
+            </svg>
+            <span class="source-chip-title">${escapeHtml(title)}</span>`;
+          list.appendChild(chip);
+        });
+      }
+
+      // Gherkin output
+      const filename = (featureNumber + '_' + featureName)
+        .replace(/[^a-zA-Z0-9_\-]/g, '_').toLowerCase() + '.feature';
+
+      const box = document.createElement('div');
+      box.className = 'gherkin-box';
+      box.innerHTML = `
+        <div class="gherkin-toolbar">
+          <div class="gherkin-toolbar-left">
+            <span class="gherkin-lang-badge">Gherkin</span>
+            <span class="gherkin-filename">${escapeHtml(filename)}</span>
+          </div>
+          <button class="btn-copy" id="copy-btn" onclick="copyGherkin()">
+            <svg width="13" height="13" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+              <rect x="9" y="9" width="13" height="13" rx="2" ry="2"/>
+              <path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1"/>
+            </svg>
+            Copy
+          </button>
+        </div>
+        <div class="gherkin-code" id="gherkin-code-block"></div>`;
+      panel.appendChild(box);
+
+      // Syntax-highlighted content
+      const codeBlock = box.querySelector('#gherkin-code-block');
+      codeBlock.innerHTML = highlightGherkin(data.featureFileContent || '');
+
+      // Store raw for copy
+      codeBlock.dataset.raw = data.featureFileContent || '';
+    }
+
+    // ── Copy to clipboard ────────────────────────────────────────────────────
+    async function copyGherkin() {
+      const block = document.getElementById('gherkin-code-block');
+      if (!block) return;
+      const raw   = block.dataset.raw || block.innerText;
+      await navigator.clipboard.writeText(raw);
+      const btn   = document.getElementById('copy-btn');
+      btn.classList.add('copied');
+      btn.innerHTML = `
+        <svg width="13" height="13" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+          <polyline points="20 6 9 17 4 12"/>
+        </svg>
+        Copied!`;
+      setTimeout(() => {
+        btn.classList.remove('copied');
+        btn.innerHTML = `
+          <svg width="13" height="13" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+            <rect x="9" y="9" width="13" height="13" rx="2" ry="2"/>
+            <path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1"/>
+          </svg>
+          Copy`;
+      }, 2200);
+    }
+
+    // ── Gherkin syntax highlighter ───────────────────────────────────────────
+    function highlightGherkin(text) {
+      return text
+        .split('\n')
+        .map(line => {
+          const escaped = escapeHtml(line);
+          // Tags
+          if (/^\s*@/.test(line))
+            return `<span class="kw-tag">${escaped}</span>`;
+          // Comments
+          if (/^\s*#/.test(line))
+            return `<span class="kw-comment">${escaped}</span>`;
+          // Feature keyword
+          if (/^\s*Feature\s*:/i.test(line))
+            return escaped.replace(/(Feature\s*:)/i, '<span class="kw-feature">$1</span>');
+          // Scenario / Scenario Outline / Background / Examples
+          if (/^\s*(Scenario Outline|Scenario|Background|Examples)\s*:/i.test(line))
+            return escaped.replace(/(Scenario Outline|Scenario|Background|Examples)(\s*:)/i,
+              '<span class="kw-scenario">$1$2</span>');
+          // Examples table header/rows
+          if (/^\s*\|/.test(line))
+            return `<span class="kw-table">${escaped}</span>`;
+          // Step keywords
+          if (/^\s*(Given|When|Then|And|But)\s/i.test(line))
+            return escaped.replace(/^(\s*)(Given|When|Then|And|But)(\s)/i,
+              '$1<span class="kw-step">$2</span>$3')
+              .replace(/&quot;([^&]*)&quot;/g, '&quot;<span class="kw-string">$1</span>&quot;');
+          return escaped;
+        })
+        .join('\n');
+    }
+
+    // ── HTML escape ──────────────────────────────────────────────────────────
+    function escapeHtml(str) {
+      return String(str)
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;');
+    }
+
+    // ── Enter key shortcut ───────────────────────────────────────────────────
+    document.addEventListener('keydown', (e) => {
+      if ((e.ctrlKey || e.metaKey) && e.key === 'Enter' && !state.loading) {
+        handleGenerate();
+      }
+    });
+  </script>
+</body>
+</html>
